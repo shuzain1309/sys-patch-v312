@@ -1,0 +1,83 @@
+[
+ {
+  "alt": "Mohandas Gandhi in 1947 - fallback: the drawn Gandhi figure (dhoti and white shawl) on the noakhali_in backdrop",
+  "id": "gandhi_portrait",
+  "must": [
+   "gandhi"
+  ],
+  "q": "Mahatma Gandhi portrait 1946"
+ },
+ {
+  "alt": "Muhammad Ali Jinnah - fallback: the drawn Jinnah figure (karakul cap, dark sherwani) on the viceroy_in backdrop",
+  "id": "jinnah_portrait",
+  "must": [
+   "jinnah"
+  ],
+  "q": "Muhammad Ali Jinnah portrait karakul"
+ },
+ {
+  "alt": "Lord Mountbatten, last Viceroy of India - fallback: the drawn Mountbatten figure (naval uniform) on the viceroy_in backdrop",
+  "id": "mountbatten_portrait",
+  "must": [
+   "mountbatten"
+  ],
+  "q": "Lord Louis Mountbatten Viceroy India 1947"
+ },
+ {
+  "alt": "Parliament House (the Council House), New Delhi - fallback: the drawn parliament_in chamber backdrop",
+  "id": "parliament_delhi",
+  "must": [
+   "parliament",
+   "delhi"
+  ],
+  "q": "Parliament House New Delhi Sansad Bhavan"
+ },
+ {
+  "alt": "The Red Fort, Delhi - fallback: the drawn redfort_in backdrop",
+  "id": "red_fort_delhi",
+  "must": [
+   "red fort"
+  ],
+  "q": "Red Fort Delhi Lahori Gate"
+ },
+ {
+  "alt": "The Golden Temple at Amritsar - fallback: the drawn golden_temple_in backdrop",
+  "id": "golden_temple",
+  "must": [
+   "golden temple"
+  ],
+  "q": "Golden Temple Amritsar sarovar"
+ },
+ {
+  "alt": "The Badshahi Mosque, Lahore - fallback: the drawn lahore_in backdrop",
+  "id": "badshahi_lahore",
+  "must": [
+   "badshahi"
+  ],
+  "q": "Badshahi Mosque Lahore Fort"
+ },
+ {
+  "alt": "A refugee train in the Punjab, 1947 - fallback: the drawn refugee_train_in prop on the train_in backdrop",
+  "id": "refugee_train_1947",
+  "must": [
+   "partition"
+  ],
+  "q": "Partition of India 1947 refugees train"
+ },
+ {
+  "alt": "Dal Lake and the Kashmir valley - fallback: the drawn kashmir_in backdrop",
+  "id": "kashmir_valley",
+  "must": [
+   "dal lake"
+  ],
+  "q": "Dal Lake Srinagar houseboats Kashmir"
+ },
+ {
+  "alt": "The evening flag ceremony at Wagah - fallback: the drawn wagah_in backdrop with both flags",
+  "id": "wagah_ceremony",
+  "must": [
+   "wagah"
+  ],
+  "q": "Wagah Attari border ceremony flag lowering"
+ }
+]
