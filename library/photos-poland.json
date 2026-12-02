@@ -1,0 +1,91 @@
+[
+ {
+  "id": "wawel_krakow",
+  "q": "Wawel Castle Krakow Vistula",
+  "must": [
+   "wawel",
+   "krakow"
+  ],
+  "alt": "Wawel Castle and cathedral above the Vistula at Krakow - fallback: the drawn wawel_pl backdrop"
+ },
+ {
+  "id": "grunwald_matejko",
+  "q": "Matejko Battle of Grunwald 1410 painting",
+  "must": [
+   "grunwald",
+   "matejko"
+  ],
+  "alt": "Jan Matejko's Battle of Grunwald - fallback: the drawn grunwald_pl field with its two banner poles"
+ },
+ {
+  "id": "vienna_kahlenberg",
+  "q": "Kahlenberg Vienna view Danube",
+  "must": [
+   "kahlenberg",
+   "vienna"
+  ],
+  "alt": "Vienna from the Kahlenberg heights - fallback: the drawn vienna_pl backdrop with the walled city and the camp"
+ },
+ {
+  "id": "hussar_portrait",
+  "q": "winged hussar armour museum Polish",
+  "must": [
+   "hussar",
+   "armour"
+  ],
+  "alt": "A winged hussar's armour with its feathered frame - fallback: the drawn wings_pl prop on its stand"
+ },
+ {
+  "id": "gdansk_port",
+  "q": "Gdansk Crane Motlawa old town",
+  "must": [
+   "gdansk",
+   "crane"
+  ],
+  "alt": "The Gdansk Crane and the Motlawa waterfront - fallback: the drawn gdansk_pl backdrop with the crane and granaries"
+ },
+ {
+  "id": "constitution_3may",
+  "q": "Matejko Constitution of 3 May 1791 painting",
+  "must": [
+   "constitution",
+   "matejko"
+  ],
+  "alt": "Jan Matejko's Constitution of 3 May 1791 - fallback: the drawn constitution_pl document on its lectern"
+ },
+ {
+  "id": "kosciuszko_portrait",
+  "q": "Tadeusz Kosciuszko portrait uniform",
+  "must": [
+   "kosciuszko"
+  ],
+  "alt": "A portrait of Tadeusz Kosciuszko - fallback: the drawn kosciuszko figure on the warsaw_pl backdrop"
+ },
+ {
+  "id": "curie_lab",
+  "q": "Marie Curie laboratory photograph",
+  "must": [
+   "curie",
+   "laboratory"
+  ],
+  "alt": "Marie Curie in her laboratory - fallback: the drawn lab_pl backdrop with the polonium_pl sample on the bench"
+ },
+ {
+  "id": "pilsudski_1918",
+  "q": "Pilsudski Warsaw 1918 November",
+  "must": [
+   "pilsudski",
+   "warsaw"
+  ],
+  "alt": "Jozef Pilsudski in Warsaw, November 1918 - fallback: the drawn station_pl backdrop with the pilsudski figure"
+ },
+ {
+  "id": "warsaw_old_town",
+  "q": "Warsaw Old Town Royal Castle square",
+  "must": [
+   "warsaw",
+   "old town"
+  ],
+  "alt": "Warsaw's Old Town and castle square, rebuilt after the war - fallback: the drawn warsaw_pl backdrop"
+ }
+]
