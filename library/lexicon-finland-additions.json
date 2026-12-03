@@ -1,0 +1,32 @@
+{
+ "_doc": "Finland lexicon additions (Winter War). Values lowercase, Google-style syllabification. FLAGGED for Bruce's lexicon listen (no clean published respelling found): Mannerheim, Hayha, Suomussalmi, Raate, Taipale, Ryti, Mikkeli, Siilasvuo, Hagglund, Kuusinen, Terijoki.",
+ "entries": {
+  "Mannerheim": "man-er-hime",
+  "Hayha": "hay-hah",
+  "Suomussalmi": "soo-oh-mus-sal-mi",
+  "Raate": "rah-te",
+  "Kollaa": "kol-lah",
+  "Taipale": "tie-pah-le",
+  "Summa": "soom-mah",
+  "Viipuri": "vee-poo-ri",
+  "Karelia": "kuh-ree-lee-uh",
+  "Karelian": "kuh-ree-lee-un",
+  "Hanko": "hahn-koh",
+  "Petsamo": "pet-sah-moh",
+  "Salla": "sal-lah",
+  "Ryti": "ree-ti",
+  "Molotov": "mol-uh-tof",
+  "Moscow": "mos-koh",
+  "Mikkeli": "mik-keh-li",
+  "motti": "mot-ti",
+  "Timoshenko": "tee-moh-shen-koh",
+  "Voroshilov": "vor-uh-shee-lof",
+  "Siilasvuo": "see-las-voo-oh",
+  "Hagglund": "heg-lund",
+  "Ladoga": "lah-duh-guh",
+  "Stalin": "stah-lin",
+  "Kuusinen": "koo-si-nen",
+  "Terijoki": "teh-ree-yoh-kee",
+  "sisu": "see-soo"
+ }
+}
