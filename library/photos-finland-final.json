@@ -1,0 +1,82 @@
+[
+ {
+  "id": "helsinki_harbour",
+  "q": "Helsinki harbour cathedral winter snow",
+  "must": [
+   "helsinki"
+  ],
+  "alt": "The drawn Helsinki waterfront of the pack: the white cathedral above the harbour ice."
+ },
+ {
+  "id": "mannerheim_portrait",
+  "q": "Carl Gustaf Emil Mannerheim portrait uniform",
+  "must": [
+   "mannerheim"
+  ],
+  "alt": "The drawn headquarters scene: Mannerheim before the great map."
+ },
+ {
+  "id": "line_bunker",
+  "q": "Mannerheim Line bunker concrete Summa",
+  "must": [
+   "bunker"
+  ],
+  "alt": "The drawn line scene: concrete strongpoints and dragon's teeth in the snow."
+ },
+ {
+  "id": "ski_patrol",
+  "q": "Finnish ski patrol Winter War 1939",
+  "must": [
+   "ski"
+  ],
+  "alt": "The drawn forest scene: ski troopers in white between the pines."
+ },
+ {
+  "id": "raate_road",
+  "q": "Raate Road Winter War memorial",
+  "must": [
+   "raate"
+  ],
+  "alt": "The drawn road scene: the single forest road running east."
+ },
+ {
+  "id": "viipuri_castle",
+  "q": "Vyborg Castle tower Viipuri",
+  "must": [
+   "castle"
+  ],
+  "alt": "The drawn Viipuri scene: the castle tower above the frozen bay."
+ },
+ {
+  "id": "hayha_portrait",
+  "q": "Simo Hayha sniper portrait",
+  "must": [
+   "simo"
+  ],
+  "alt": "The drawn forest scene: the sniper kneeling by his rifle in the snow."
+ },
+ {
+  "id": "mikkeli_hq",
+  "q": "Mannerheim headquarters Mikkeli",
+  "must": [
+   "mikkeli"
+  ],
+  "alt": "The drawn headquarters room: the great map on the wooden wall."
+ },
+ {
+  "id": "karelian_evacuees",
+  "q": "Karelian evacuees Winter War 1940 Finland",
+  "must": [
+   "evacuee"
+  ],
+  "alt": "The drawn farmstead scene: the family sledge loaded with bundles."
+ },
+ {
+  "id": "winter_tank",
+  "q": "Soviet tank Winter War Finland snow 1939",
+  "must": [
+   "tank"
+  ],
+  "alt": "The drawn line scene: armour halted before the dragon's teeth."
+ }
+]
