@@ -1,0 +1,50 @@
+[
+ {
+  "id": "jelling_stones",
+  "q": "Jelling stones Denmark runestone Harald Bluetooth",
+  "must": [
+   "jelling"
+  ],
+  "alt": "The drawn Jelling scene: the great stone raised between the two mounds."
+ },
+ {
+  "id": "canterbury_cathedral",
+  "q": "Canterbury Cathedral nave interior",
+  "must": [
+   "canterbury"
+  ],
+  "alt": "The drawn Canterbury scene: the shrine and its candles in the Trinity Chapel."
+ },
+ {
+  "id": "stowe_cnut_emma",
+  "q": "Cnut Emma New Minster Liber Vitae cross altar manuscript",
+  "must": [
+   "cnut"
+  ],
+  "alt": "The drawn altar scene: Cnut and Emma presenting the gold cross, after the Stowe image."
+ },
+ {
+  "id": "roskilde_cathedral",
+  "q": "Roskilde Cathedral interior royal tombs Denmark",
+  "must": [
+   "roskilde"
+  ],
+  "alt": "The drawn Roskilde scene: the brick nave and the kings' sarcophagi."
+ },
+ {
+  "id": "roskilde_longship",
+  "q": "Viking longship Roskilde Viking Ship Museum Denmark",
+  "must": [
+   "ship"
+  ],
+  "alt": "The drawn North Sea scene: the longship under its striped sail at the waterline."
+ },
+ {
+  "id": "winchester_cathedral",
+  "q": "Winchester Cathedral mortuary chests interior",
+  "must": [
+   "winchester"
+  ],
+  "alt": "The drawn Winchester scene: the painted mortuary chests on the presbytery screens."
+ }
+]
