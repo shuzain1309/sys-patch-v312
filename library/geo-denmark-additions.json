@@ -1,0 +1,319 @@
+{
+ "_doc": "Denmark additions for 'Why Did Denmark Once Rule England?' (Cnut, 965-1035). wessex/mercia/northumbria are hand-drawn c.1016 kingdom shapes at framing accuracy (approx); north_sea is the sea itself drawn as a region so the crossing can be coloured as a road. NEW PIN 'Winchester England' [-1.31, 51.06] is Winchester, Hampshire \u2014 the library's existing 'Winchester' [-78.16, 39.18] is Winchester, VIRGINIA, USA and must never be staged in this story. Assandun is placed at Ashingdon, Essex (the commonly identified site; Hadstock is the rival candidate). All pts are coordinate ARRAYS (the Finland stringified-pts defect is not repeated); rings machine-checked: 0 self-intersections.",
+ "places": {
+  "Roskilde": [
+   12.09,
+   55.64
+  ],
+  "Jelling": [
+   9.42,
+   55.76
+  ],
+  "Canterbury": [
+   1.08,
+   51.28
+  ],
+  "Gainsborough": [
+   -0.77,
+   53.4
+  ],
+  "Assandun": [
+   0.79,
+   51.6
+  ],
+  "Ribe": [
+   8.76,
+   55.33
+  ],
+  "Winchester England": [
+   -1.31,
+   51.06
+  ],
+  "Shaftesbury": [
+   -2.2,
+   51.01
+  ],
+  "Oxford": [
+   -1.26,
+   51.75
+  ],
+  "Southampton": [
+   -1.4,
+   50.9
+  ],
+  "Greenwich": [
+   -0.01,
+   51.48
+  ]
+ },
+ "regions": {
+  "wessex": {
+   "color": "#8a6d3b",
+   "name": "Wessex",
+   "sub": "the English south",
+   "pts": [
+    [
+     -5.0,
+     50.3
+    ],
+    [
+     -3.6,
+     50.7
+    ],
+    [
+     -1.9,
+     50.8
+    ],
+    [
+     -0.9,
+     50.85
+    ],
+    [
+     -0.8,
+     51.3
+    ],
+    [
+     -1.3,
+     51.75
+    ],
+    [
+     -2.2,
+     51.85
+    ],
+    [
+     -2.75,
+     51.6
+    ],
+    [
+     -3.05,
+     51.2
+    ],
+    [
+     -3.5,
+     51.05
+    ],
+    [
+     -4.2,
+     50.55
+    ],
+    [
+     -5.0,
+     50.3
+    ]
+   ]
+  },
+  "mercia": {
+   "color": "#a5714f",
+   "name": "Mercia",
+   "sub": "the English midlands",
+   "pts": [
+    [
+     -3.05,
+     51.2
+    ],
+    [
+     -2.75,
+     51.6
+    ],
+    [
+     -2.2,
+     51.85
+    ],
+    [
+     -1.3,
+     51.75
+    ],
+    [
+     -0.85,
+     52.05
+    ],
+    [
+     -0.5,
+     52.4
+    ],
+    [
+     -0.9,
+     52.9
+    ],
+    [
+     -1.5,
+     53.35
+    ],
+    [
+     -2.2,
+     53.6
+    ],
+    [
+     -2.9,
+     53.3
+    ],
+    [
+     -3.1,
+     52.6
+    ],
+    [
+     -3.05,
+     51.2
+    ]
+   ]
+  },
+  "northumbria": {
+   "color": "#5d6d7a",
+   "name": "Northumbria",
+   "sub": "the English north",
+   "pts": [
+    [
+     -2.9,
+     53.3
+    ],
+    [
+     -2.2,
+     53.6
+    ],
+    [
+     -1.5,
+     53.35
+    ],
+    [
+     -0.9,
+     52.9
+    ],
+    [
+     0.5,
+     54.5
+    ],
+    [
+     -0.5,
+     55.8
+    ],
+    [
+     -2.0,
+     55.5
+    ],
+    [
+     -2.9,
+     55.9
+    ],
+    [
+     -4.7,
+     54.9
+    ],
+    [
+     -4.8,
+     54.4
+    ],
+    [
+     -3.6,
+     53.9
+    ],
+    [
+     -2.9,
+     53.3
+    ]
+   ]
+  },
+  "north_sea": {
+   "color": "#2f86c4",
+   "name": "The North Sea",
+   "sub": "the sea road",
+   "pts": [
+    [
+     -2.0,
+     50.6
+    ],
+    [
+     1.5,
+     51.3
+    ],
+    [
+     4.0,
+     52.6
+    ],
+    [
+     7.0,
+     53.8
+    ],
+    [
+     8.6,
+     55.2
+    ],
+    [
+     8.2,
+     57.2
+    ],
+    [
+     5.0,
+     58.6
+    ],
+    [
+     1.0,
+     58.2
+    ],
+    [
+     -1.8,
+     57.4
+    ],
+    [
+     -3.2,
+     55.2
+    ],
+    [
+     -2.6,
+     52.8
+    ],
+    [
+     -2.0,
+     50.6
+    ]
+   ]
+  }
+ },
+ "lines": {
+  "north_sea_crossing": {
+   "color": "#59d0ff",
+   "name": "The North Sea crossing",
+   "pts": [
+    [
+     8.76,
+     55.33
+    ],
+    [
+     5.5,
+     54.6
+    ],
+    [
+     2.0,
+     53.9
+    ],
+    [
+     -0.4,
+     53.45
+    ]
+   ],
+   "width": 6
+  },
+  "danegeld_route": {
+   "color": "#e8c14a",
+   "name": "The Danegeld route",
+   "pts": [
+    [
+     -0.12,
+     51.5
+    ],
+    [
+     2.0,
+     52.4
+    ],
+    [
+     5.5,
+     53.8
+    ],
+    [
+     9.57,
+     54.48
+    ]
+   ],
+   "width": 6
+  }
+ }
+}

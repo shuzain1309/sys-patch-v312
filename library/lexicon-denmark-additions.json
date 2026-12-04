@@ -1,0 +1,33 @@
+{
+ "_doc": "Denmark lexicon additions (Cnut). Values lowercase ONLY, Google 'Sounds like' syllabification where a standard respelling exists. Cnut ('kuh-noot') already exists in the library and is not repeated. FLAGGED for Bruce's lexicon listen (no clean published respelling found; careful syllabifications): Aethelred, Aelfheah, Streona, Harthacnut, Jelling, Roskilde, Assandun, Hedeby, heregeld, fyrd, thegn. Jelling ('yel-ing'), Danelaw ('dayn-law') and Hedeby ('heh-deh-bee') already existed in the library and are NOT repeated or overridden.",
+ "entries": {
+  "Sweyn": "swayn",
+  "Forkbeard": "fork-beerd",
+  "Aethelred": "ath-el-red",
+  "Emma": "em-uh",
+  "Edmund Ironside": "ed-mund eye-urn-side",
+  "Ironside": "eye-urn-side",
+  "Eadric": "ed-rick",
+  "Streona": "stree-oh-nuh",
+  "Thorkell": "thor-kell",
+  "Harthacnut": "harth-kuh-noot",
+  "Harefoot": "hair-foot",
+  "Roskilde": "ros-kil-duh",
+  "Danegeld": "dane-geld",
+  "Assandun": "ass-un-dun",
+  "Gainsborough": "gaynz-bruh",
+  "Aelfheah": "elf-hay-ah",
+  "Wulfstan": "wolf-stan",
+  "Shaftesbury": "shafts-bree",
+  "heregeld": "hair-uh-geld",
+  "housecarls": "house-carls",
+  "thegn": "thayn",
+  "thegns": "thaynz",
+  "fyrd": "feerd",
+  "Gunhild": "gun-hild",
+  "Trondheim": "tron-hime",
+  "Stowe": "stoh",
+  "Canterbury": "kan-ter-bree",
+  "Winchester": "win-ches-ter"
+ }
+}
