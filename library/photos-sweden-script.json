@@ -1,0 +1,50 @@
+[
+ {
+  "id": "stockholm_old_town",
+  "q": "Stockholm old town Gamla Stan palace waterfront",
+  "must": [
+   "stockholm"
+  ],
+  "alt": "The drawn Stockholm scene: the palace block across the harbour water, the fleet's masts at the quay."
+ },
+ {
+  "id": "uppsala_cathedral",
+  "q": "Uppsala Cathedral twin spires Sweden",
+  "must": [
+   "uppsala"
+  ],
+  "alt": "The drawn Uppsala scene: the cathedral's twin spires over the river plain."
+ },
+ {
+  "id": "vasa_ship",
+  "q": "Vasa ship museum Stockholm warship",
+  "must": [
+   "vasa"
+  ],
+  "alt": "The drawn Baltic scene: a Swedish warship under sail at the waterline."
+ },
+ {
+  "id": "lutzen_memorial",
+  "q": "Lutzen Gustav Adolf memorial battlefield Germany",
+  "must": [
+   "lutzen"
+  ],
+  "alt": "The drawn Lutzen scene: the fog on the field where the king fell."
+ },
+ {
+  "id": "narva_castle",
+  "q": "Narva Hermann Castle Estonia tower",
+  "must": [
+   "narva"
+  ],
+  "alt": "The drawn Narva scene: the Tall Hermann tower over the snow."
+ },
+ {
+  "id": "poltava_memorial",
+  "q": "Poltava battlefield memorial Ukraine",
+  "must": [
+   "poltava"
+  ],
+  "alt": "The drawn Poltava scene: the redoubt earthwork on the steppe."
+ }
+]
