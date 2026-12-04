@@ -1,0 +1,608 @@
+{
+ "_doc": "Sweden additions for 'Why Was Sweden Once Europe's Superpower?' (1523-1721). finland_1655 is Sweden's eastern half in the 1600s (NOT finland_1939/1940); sweden_1655 extends the library's southern 'sweden' polygon north to the Bothnian coast for the empire maps; estonia_1655, livonia_1655, ingria_1655, pomerania_1648, bremen_verden_1648, scania_1658 and ukraine_1709 are hand-drawn period shapes (approx). Helsinki [24.94, 60.17] and Leipzig [12.37, 51.34] already exist in the library and are reused as-is. The Deluge map colours commonwealth_1618 from the existing library \u2014 poland_1945_shift is the WRONG shape for 1655 and is never used. All pts are coordinate ARRAYS; rings machine-checked: 0 self-intersections.",
+ "places": {
+  "Stockholm": [
+   18.07,
+   59.33
+  ],
+  "Gothenburg": [
+   11.97,
+   57.71
+  ],
+  "Riga": [
+   24.11,
+   56.95
+  ],
+  "Breitenfeld": [
+   12.38,
+   51.4
+  ],
+  "Kalmar": [
+   16.36,
+   56.66
+  ],
+  "Dalarna": [
+   15.0,
+   60.9
+  ],
+  "Fredriksten": [
+   11.39,
+   59.12
+  ],
+  "Bender": [
+   29.77,
+   46.83
+  ],
+  "St Petersburg": [
+   30.31,
+   59.94
+  ],
+  "Kliszow": [
+   20.88,
+   50.62
+  ],
+  "Kircholm": [
+   24.35,
+   56.85
+  ],
+  "Stralsund": [
+   13.08,
+   54.31
+  ]
+ },
+ "regions": {
+  "sweden_1655": {
+   "color": "#2b5aa6",
+   "name": "Sweden",
+   "sub": "the kingdom",
+   "pts": [
+    [
+     12.5,
+     55.4
+    ],
+    [
+     14,
+     55.4
+    ],
+    [
+     16,
+     56.5
+    ],
+    [
+     17,
+     57
+    ],
+    [
+     18.6,
+     56.7
+    ],
+    [
+     19,
+     58.5
+    ],
+    [
+     18.2,
+     59.5
+    ],
+    [
+     17.5,
+     60.5
+    ],
+    [
+     16.8,
+     62
+    ],
+    [
+     15.8,
+     63.6
+    ],
+    [
+     14.2,
+     65
+    ],
+    [
+     12.6,
+     64.2
+    ],
+    [
+     11.6,
+     62.2
+    ],
+    [
+     12,
+     60
+    ],
+    [
+     12.3,
+     58.6
+    ],
+    [
+     12,
+     56.9
+    ],
+    [
+     12.5,
+     55.4
+    ]
+   ]
+  },
+  "finland_1655": {
+   "color": "#4a7ab5",
+   "name": "Finland",
+   "sub": "Sweden's eastern half",
+   "pts": [
+    [
+     21,
+     60
+    ],
+    [
+     22.5,
+     59.9
+    ],
+    [
+     24,
+     59.7
+    ],
+    [
+     26,
+     59.9
+    ],
+    [
+     28,
+     59.6
+    ],
+    [
+     30,
+     59.8
+    ],
+    [
+     31.5,
+     60.5
+    ],
+    [
+     31,
+     62
+    ],
+    [
+     30,
+     63.5
+    ],
+    [
+     29,
+     65
+    ],
+    [
+     26,
+     65.5
+    ],
+    [
+     23.5,
+     64.6
+    ],
+    [
+     22,
+     63.2
+    ],
+    [
+     21.4,
+     61.6
+    ],
+    [
+     21,
+     60
+    ]
+   ]
+  },
+  "estonia_1655": {
+   "color": "#4a7ab5",
+   "name": "Estonia",
+   "sub": "Swedish since 1561",
+   "pts": [
+    [
+     22,
+     59.5
+    ],
+    [
+     24,
+     59.6
+    ],
+    [
+     26,
+     59.5
+    ],
+    [
+     28,
+     59.4
+    ],
+    [
+     29.4,
+     59.2
+    ],
+    [
+     29,
+     58.3
+    ],
+    [
+     27,
+     58
+    ],
+    [
+     24.5,
+     58.2
+    ],
+    [
+     22.5,
+     58.4
+    ],
+    [
+     22,
+     59.5
+    ]
+   ]
+  },
+  "livonia_1655": {
+   "color": "#4a7ab5",
+   "name": "Livonia",
+   "sub": "taken 1621-1629",
+   "pts": [
+    [
+     22.5,
+     58.3
+    ],
+    [
+     24.5,
+     58.1
+    ],
+    [
+     27,
+     58
+    ],
+    [
+     29,
+     58.2
+    ],
+    [
+     28.5,
+     57
+    ],
+    [
+     26,
+     56.6
+    ],
+    [
+     24,
+     56.8
+    ],
+    [
+     22.8,
+     57.2
+    ],
+    [
+     22.5,
+     58.3
+    ]
+   ]
+  },
+  "ingria_1655": {
+   "color": "#4a7ab5",
+   "name": "Ingria",
+   "sub": "Russia's closed window",
+   "pts": [
+    [
+     28,
+     59.5
+    ],
+    [
+     29.5,
+     59.3
+    ],
+    [
+     30.5,
+     59.9
+    ],
+    [
+     31.5,
+     60.3
+    ],
+    [
+     30.8,
+     60.7
+    ],
+    [
+     29,
+     60.3
+    ],
+    [
+     28.2,
+     60
+    ],
+    [
+     28,
+     59.5
+    ]
+   ]
+  },
+  "pomerania_1648": {
+   "color": "#4a7ab5",
+   "name": "Pomerania",
+   "sub": "won at Westphalia",
+   "pts": [
+    [
+     13,
+     54.3
+    ],
+    [
+     14.5,
+     54.5
+    ],
+    [
+     16,
+     54.3
+    ],
+    [
+     17,
+     54.2
+    ],
+    [
+     16.8,
+     53.4
+    ],
+    [
+     15,
+     53.2
+    ],
+    [
+     13.5,
+     53.3
+    ],
+    [
+     12.8,
+     53.8
+    ],
+    [
+     13,
+     54.3
+    ]
+   ]
+  },
+  "bremen_verden_1648": {
+   "color": "#4a7ab5",
+   "name": "Bremen-Verden",
+   "sub": "won at Westphalia",
+   "pts": [
+    [
+     8.5,
+     53.6
+    ],
+    [
+     9.5,
+     53.7
+    ],
+    [
+     10.3,
+     53.5
+    ],
+    [
+     10,
+     53
+    ],
+    [
+     9.3,
+     52.9
+    ],
+    [
+     8.6,
+     53.1
+    ],
+    [
+     8.5,
+     53.6
+    ]
+   ]
+  },
+  "scania_1658": {
+   "color": "#2b5aa6",
+   "name": "Scania",
+   "sub": "taken at Roskilde 1658",
+   "pts": [
+    [
+     12.7,
+     55.4
+    ],
+    [
+     14,
+     55.4
+    ],
+    [
+     15.5,
+     56
+    ],
+    [
+     16,
+     56.3
+    ],
+    [
+     15.8,
+     56.9
+    ],
+    [
+     14.8,
+     57
+    ],
+    [
+     13.8,
+     57.2
+    ],
+    [
+     12.9,
+     56.9
+    ],
+    [
+     12.6,
+     56.2
+    ],
+    [
+     12.7,
+     55.4
+    ]
+   ]
+  },
+  "saxony_1631": {
+   "color": "#8a6d3b",
+   "name": "Saxony",
+   "sub": "the elector's land",
+   "pts": [
+    [
+     11.5,
+     50.8
+    ],
+    [
+     13.5,
+     50.8
+    ],
+    [
+     14.5,
+     51.5
+    ],
+    [
+     14,
+     52.3
+    ],
+    [
+     12.5,
+     52.4
+    ],
+    [
+     11.6,
+     51.8
+    ],
+    [
+     11.5,
+     50.8
+    ]
+   ]
+  },
+  "ukraine_1709": {
+   "color": "#8a7d4a",
+   "name": "Ukraine",
+   "sub": "the invasion road",
+   "pts": [
+    [
+     28,
+     49
+    ],
+    [
+     31,
+     48.5
+    ],
+    [
+     34.5,
+     48.8
+    ],
+    [
+     37,
+     49.5
+    ],
+    [
+     36,
+     51
+    ],
+    [
+     33,
+     51.5
+    ],
+    [
+     30,
+     51
+    ],
+    [
+     28,
+     50.2
+    ],
+    [
+     28,
+     49
+    ]
+   ]
+  }
+ },
+ "lines": {
+  "frozen_belts_1658": {
+   "color": "#59d0ff",
+   "name": "The march across the frozen Belts, 1658",
+   "pts": [
+    [
+     9.8,
+     55.42
+    ],
+    [
+     10.6,
+     55.3
+    ],
+    [
+     11.3,
+     55.35
+    ],
+    [
+     12.0,
+     55.5
+    ],
+    [
+     12.57,
+     55.68
+    ]
+   ],
+   "width": 6
+  },
+  "landing_1630": {
+   "color": "#e8c14a",
+   "name": "The landing in Pomerania, 1630",
+   "pts": [
+    [
+     18.07,
+     59.33
+    ],
+    [
+     16.5,
+     57.2
+    ],
+    [
+     14.8,
+     55.2
+    ],
+    [
+     13.9,
+     54.15
+    ]
+   ],
+   "width": 6
+  },
+  "poltava_march_1708": {
+   "color": "#b03a2e",
+   "name": "The march on Moscow, 1708",
+   "pts": [
+    [
+     27,
+     57.5
+    ],
+    [
+     29,
+     54.5
+    ],
+    [
+     31,
+     52
+    ],
+    [
+     33,
+     50.5
+    ],
+    [
+     34.55,
+     49.59
+    ]
+   ],
+   "width": 6
+  }
+ }
+}
