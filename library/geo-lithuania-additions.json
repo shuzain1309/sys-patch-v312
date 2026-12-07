@@ -1,0 +1,540 @@
+{
+ "_doc": "Lithuania additions for 'Why Was Lithuania Once the Largest Country in Europe?' (the pagan tribes to Lublin 1569, coda to 1990). duchy_1253 / duchy_1323 / duchy_1385 / duchy_1430 are the Grand Duchy's growth stages drawn fresh for this production (approx hand-drawn shapes) \u2014 the library's commonwealth_1618 is the 1618 union shape and is NEVER used for the Grand Duchy, and russia_1584 / russia_1650 / russia_1796 and prussia_1740 / prussia_1792 are the wrong shapes and centuries for 1400s Muscovy and the Teutonic Order and are never used. lithuania_modern is the present-day republic (post-1900 borders, staged with approx:true). Existing library pins reused as-is: Kiev / Kyiv [30.52, 50.45], Smolensk [32.05, 54.78], Krakow [19.94, 50.05], Tannenberg [20.13, 53.48] (the Grunwald field \u2014 the script stages it with an explicit GRUNWALD name/lon/lat pin, never the Tannenberg place name), Warsaw, Moscow, Novgorod, Vienna. All pts are coordinate ARRAYS; rings machine-checked: 0 self-intersections. Vilnius [25.28, 54.69], Lublin [22.57, 51.25] and Grodno [23.83, 53.68] already exist in the merged library at identical coordinates (Poland build) and are reused as-is, so they are not repeated in the places below.",
+ "lines": {
+  "daugava": {
+   "color": "#2f86c4",
+   "name": "the Daugava",
+   "pts": [
+    [
+     30.4,
+     55.9
+    ],
+    [
+     28.8,
+     55.48
+    ],
+    [
+     27.2,
+     56.2
+    ],
+    [
+     25.6,
+     56.7
+    ],
+    [
+     24.11,
+     56.95
+    ]
+   ],
+   "width": 6
+  },
+  "dnieper": {
+   "color": "#2f86c4",
+   "name": "the Dnieper",
+   "pts": [
+    [
+     32.05,
+     54.78
+    ],
+    [
+     31.6,
+     53.2
+    ],
+    [
+     30.9,
+     51.2
+    ],
+    [
+     30.52,
+     50.45
+    ],
+    [
+     31.2,
+     48.2
+    ],
+    [
+     31.9,
+     46.6
+    ]
+   ],
+   "width": 6
+  },
+  "nemunas": {
+   "color": "#2f86c4",
+   "name": "the Nemunas",
+   "pts": [
+    [
+     21.1,
+     55.4
+    ],
+    [
+     22.6,
+     55.15
+    ],
+    [
+     23.9,
+     54.9
+    ],
+    [
+     25.28,
+     54.69
+    ],
+    [
+     26.4,
+     54.35
+    ]
+   ],
+   "width": 6
+  }
+ },
+ "places": {
+  "Kaunas": [
+   23.9,
+   54.9
+  ],
+  "Kernave": [
+   24.85,
+   54.88
+  ],
+  "Krewo": [
+   26.28,
+   54.31
+  ],
+  "Marienburg": [
+   19.03,
+   54.04
+  ],
+  "Polotsk": [
+   28.8,
+   55.48
+  ],
+  "Trakai": [
+   24.93,
+   54.65
+  ],
+  "Vitebsk": [
+   30.2,
+   55.19
+  ]
+ },
+ "regions": {
+  "duchy_1323": {
+   "color": "#2e6b34",
+   "name": "The Grand Duchy",
+   "pts": [
+    [
+     21.0,
+     55.9
+    ],
+    [
+     24.0,
+     56.4
+    ],
+    [
+     27.5,
+     56.2
+    ],
+    [
+     29.0,
+     55.3
+    ],
+    [
+     27.5,
+     53.8
+    ],
+    [
+     24.5,
+     53.2
+    ],
+    [
+     21.8,
+     54.2
+    ],
+    [
+     21.0,
+     55.9
+    ]
+   ],
+   "sub": "Gediminas, 1323"
+  },
+  "duchy_1385": {
+   "color": "#2e6b34",
+   "name": "The Grand Duchy",
+   "pts": [
+    [
+     21.0,
+     56.0
+    ],
+    [
+     25.0,
+     56.6
+    ],
+    [
+     29.5,
+     56.4
+    ],
+    [
+     32.0,
+     55.4
+    ],
+    [
+     31.5,
+     53.0
+    ],
+    [
+     29.0,
+     51.6
+    ],
+    [
+     25.5,
+     51.0
+    ],
+    [
+     22.5,
+     52.2
+    ],
+    [
+     21.2,
+     53.8
+    ],
+    [
+     21.0,
+     56.0
+    ]
+   ],
+   "sub": "at Krewo, 1385"
+  },
+  "duchy_1430": {
+   "color": "#2e6b34",
+   "name": "The Grand Duchy",
+   "pts": [
+    [
+     21.0,
+     56.1
+    ],
+    [
+     26.0,
+     56.6
+    ],
+    [
+     31.0,
+     57.0
+    ],
+    [
+     34.5,
+     56.2
+    ],
+    [
+     35.0,
+     54.0
+    ],
+    [
+     33.0,
+     51.5
+    ],
+    [
+     31.0,
+     48.8
+    ],
+    [
+     29.5,
+     46.4
+    ],
+    [
+     27.0,
+     45.9
+    ],
+    [
+     24.5,
+     48.2
+    ],
+    [
+     22.5,
+     50.2
+    ],
+    [
+     21.3,
+     52.6
+    ],
+    [
+     21.0,
+     56.1
+    ]
+   ],
+   "sub": "Vytautas's peak, c. 1430"
+  },
+  "lithuania_1253": {
+   "color": "#2e6b34",
+   "name": "Lithuania",
+   "pts": [
+    [
+     21.0,
+     55.6
+    ],
+    [
+     23.0,
+     56.0
+    ],
+    [
+     25.5,
+     56.1
+    ],
+    [
+     26.3,
+     55.2
+    ],
+    [
+     25.0,
+     54.2
+    ],
+    [
+     22.8,
+     53.9
+    ],
+    [
+     21.4,
+     54.6
+    ],
+    [
+     21.0,
+     55.6
+    ]
+   ],
+   "sub": "Mindaugas's kingdom, 1253"
+  },
+  "lithuania_modern": {
+   "color": "#e8c14a",
+   "name": "Lithuania",
+   "pts": [
+    [
+     20.95,
+     55.72
+    ],
+    [
+     23.5,
+     55.95
+    ],
+    [
+     26.12,
+     56.45
+    ],
+    [
+     26.4,
+     55.6
+    ],
+    [
+     25.2,
+     54.2
+    ],
+    [
+     22.7,
+     53.85
+    ],
+    [
+     21.1,
+     54.75
+    ],
+    [
+     20.95,
+     55.72
+    ]
+   ],
+   "sub": "the republic today"
+  },
+  "muscovy_1430": {
+   "color": "#5d6d5a",
+   "name": "Muscovy",
+   "pts": [
+    [
+     31.5,
+     57.0
+    ],
+    [
+     36.0,
+     57.4
+    ],
+    [
+     39.5,
+     56.4
+    ],
+    [
+     40.0,
+     53.5
+    ],
+    [
+     37.0,
+     51.8
+    ],
+    [
+     33.5,
+     51.6
+    ],
+    [
+     34.2,
+     54.2
+    ],
+    [
+     31.5,
+     57.0
+    ]
+   ],
+   "sub": "c. 1430"
+  },
+  "poland_1385": {
+   "color": "#a33327",
+   "name": "Poland",
+   "pts": [
+    [
+     15.8,
+     50.2
+    ],
+    [
+     18.5,
+     49.7
+    ],
+    [
+     21.5,
+     50.3
+    ],
+    [
+     23.2,
+     51.8
+    ],
+    [
+     22.4,
+     53.6
+    ],
+    [
+     19.5,
+     54.4
+    ],
+    [
+     17.0,
+     53.8
+    ],
+    [
+     15.9,
+     52.0
+    ],
+    [
+     15.8,
+     50.2
+    ]
+   ],
+   "sub": "the kingdom, 1385"
+  },
+  "rus_lands": {
+   "color": "#a05a2c",
+   "name": "The Rus Lands",
+   "pts": [
+    [
+     25.5,
+     51.5
+    ],
+    [
+     29.0,
+     50.8
+    ],
+    [
+     33.0,
+     51.8
+    ],
+    [
+     34.5,
+     54.5
+    ],
+    [
+     32.0,
+     57.5
+    ],
+    [
+     28.5,
+     58.2
+    ],
+    [
+     26.0,
+     56.0
+    ],
+    [
+     25.0,
+     53.5
+    ],
+    [
+     25.5,
+     51.5
+    ]
+   ],
+   "sub": "the principalities"
+  },
+  "samogitia": {
+   "color": "#4a7d46",
+   "name": "Samogitia",
+   "pts": [
+    [
+     21.0,
+     55.7
+    ],
+    [
+     22.8,
+     56.2
+    ],
+    [
+     24.2,
+     55.8
+    ],
+    [
+     23.4,
+     55.1
+    ],
+    [
+     21.6,
+     55.0
+    ],
+    [
+     21.0,
+     55.7
+    ]
+   ],
+   "sub": "the western frontier"
+  },
+  "teutonic_order": {
+   "color": "#e8e2d2",
+   "name": "The Teutonic Order",
+   "pts": [
+    [
+     17.8,
+     54.0
+    ],
+    [
+     19.5,
+     54.2
+    ],
+    [
+     21.2,
+     54.4
+    ],
+    [
+     22.2,
+     55.2
+    ],
+    [
+     21.4,
+     55.8
+    ],
+    [
+     19.6,
+     55.6
+    ],
+    [
+     18.2,
+     55.0
+    ],
+    [
+     17.8,
+     54.0
+    ]
+   ],
+   "sub": "the crusading state"
+  }
+ }
+}
