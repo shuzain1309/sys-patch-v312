@@ -1,0 +1,50 @@
+[
+ {
+  "alt": "The drawn Vilnius scene: the Gediminas tower on the castle hill over the wooden town.",
+  "id": "vilnius_old_town",
+  "must": [
+   "vilnius"
+  ],
+  "q": "Vilnius old town Gediminas Tower castle hill"
+ },
+ {
+  "alt": "The drawn Trakai scene: the red-brick island castle on the lake, reached by its wooden bridge.",
+  "id": "trakai_castle",
+  "must": [
+   "trakai"
+  ],
+  "q": "Trakai Island Castle lake Lithuania"
+ },
+ {
+  "alt": "The drawn Kernave scene: the grassed hillfort mounds above the river valley.",
+  "id": "kernave_hillforts",
+  "must": [
+   "kernave"
+  ],
+  "q": "Kernave hillforts Lithuania mounds"
+ },
+ {
+  "alt": "The drawn Grunwald scene: the open field where the joined armies broke the Order.",
+  "id": "grunwald_memorial",
+  "must": [
+   "grunwald"
+  ],
+  "q": "Grunwald battlefield memorial Poland 1410"
+ },
+ {
+  "alt": "The drawn Marienburg scene: the Order's great brick fortress and its tower.",
+  "id": "malbork_castle",
+  "must": [
+   "malbork"
+  ],
+  "q": "Malbork Castle Teutonic fortress Poland"
+ },
+ {
+  "alt": "The drawn grove scene: the great oaks and altar stones of the old faith.",
+  "id": "pagan_grove",
+  "must": [
+   "oak"
+  ],
+  "q": "Lithuania sacred grove oak forest"
+ }
+]
