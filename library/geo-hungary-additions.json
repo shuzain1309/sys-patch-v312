@@ -1,0 +1,591 @@
+{
+ "_doc": "Hungary additions for 'Why Was Hungary Once Three Times Bigger?' (Arpad c. 895 to Trianon 1920). All kingdom polygons drawn fresh for this production at their chapter's extent - the library's austria_1792 (Habsburg shape), bulgaria_ottoman (Ottoman Balkans) and poland_1945_shift (modern Poland) are traps and are NEVER used for the kingdom. hungary_1867 is the pre-Trianon extent of the Lands of the Crown of St Stephen INCLUDING Croatia-Slavonia (325,411 sq km in 1910); hungary_1920 is the Trianon shape (93,073 sq km), staged with approx:true. Existing library pins reused as-is: Vienna [16.37, 48.21], Belgrade [20.46, 44.82], Bucharest [26.1, 44.43], Prague, Warsaw, Sofia, Constantinople, Munich. All pts are coordinate ARRAYS; rings machine-checked: 0 self-intersections; every script label anchor point-in-polygon verified.",
+ "lines": {
+  "danube_middle": {
+   "color": "#2f86c4",
+   "name": "the Middle Danube",
+   "width": 6,
+   "pts": [
+    [
+     16.37,
+     48.21
+    ],
+    [
+     17.11,
+     48.14
+    ],
+    [
+     18.0,
+     47.9
+    ],
+    [
+     18.74,
+     47.79
+    ],
+    [
+     19.05,
+     47.5
+    ],
+    [
+     18.9,
+     46.6
+    ],
+    [
+     18.65,
+     45.94
+    ],
+    [
+     19.6,
+     45.3
+    ],
+    [
+     20.46,
+     44.82
+    ],
+    [
+     21.8,
+     44.6
+    ],
+    [
+     22.9,
+     44.0
+    ]
+   ]
+  },
+  "tisza": {
+   "color": "#2f86c4",
+   "name": "the Tisza",
+   "width": 6,
+   "pts": [
+    [
+     23.2,
+     48.4
+    ],
+    [
+     21.41,
+     48.12
+    ],
+    [
+     20.6,
+     47.6
+    ],
+    [
+     20.18,
+     47.18
+    ],
+    [
+     20.15,
+     46.25
+    ],
+    [
+     20.2,
+     45.05
+    ]
+   ]
+  }
+ },
+ "places": {
+  "Budapest": [
+   19.05,
+   47.5
+  ],
+  "Buda": [
+   19.03,
+   47.5
+  ],
+  "Esztergom": [
+   18.74,
+   47.79
+  ],
+  "Szekesfehervar": [
+   18.41,
+   47.19
+  ],
+  "Eger": [
+   20.37,
+   47.9
+  ],
+  "Mohacs": [
+   18.65,
+   45.94
+  ],
+  "Debrecen": [
+   21.63,
+   47.53
+  ],
+  "Szeged": [
+   20.15,
+   46.25
+  ],
+  "Pecs": [
+   18.23,
+   46.07
+  ],
+  "Bratislava": [
+   17.11,
+   48.14
+  ],
+  "Timisoara": [
+   21.23,
+   45.75
+  ],
+  "Cluj": [
+   23.6,
+   46.77
+  ],
+  "Sibiu": [
+   24.15,
+   45.79
+  ],
+  "Kosice": [
+   21.26,
+   48.72
+  ],
+  "Sopron": [
+   16.58,
+   47.68
+  ]
+ },
+ "regions": {
+  "carpathian_basin": {
+   "color": "#7fa56a",
+   "name": "The Carpathian Basin",
+   "sub": "the ring of mountains",
+   "pts": [
+    [
+     14.8,
+     48.2
+    ],
+    [
+     17.5,
+     49.3
+    ],
+    [
+     20.5,
+     49.9
+    ],
+    [
+     24.0,
+     49.6
+    ],
+    [
+     27.0,
+     48.6
+    ],
+    [
+     28.6,
+     47.3
+    ],
+    [
+     27.5,
+     45.8
+    ],
+    [
+     25.0,
+     44.3
+    ],
+    [
+     22.0,
+     43.9
+    ],
+    [
+     19.5,
+     44.2
+    ],
+    [
+     17.0,
+     45.2
+    ],
+    [
+     15.0,
+     46.3
+    ],
+    [
+     14.8,
+     48.2
+    ]
+   ]
+  },
+  "hungary_1000": {
+   "color": "#2e7d46",
+   "name": "The Kingdom of Hungary",
+   "sub": "Stephen I, 1000",
+   "pts": [
+    [
+     16.0,
+     48.5
+    ],
+    [
+     18.5,
+     49.3
+    ],
+    [
+     21.5,
+     49.5
+    ],
+    [
+     24.5,
+     48.9
+    ],
+    [
+     26.8,
+     47.9
+    ],
+    [
+     27.6,
+     46.9
+    ],
+    [
+     25.5,
+     45.6
+    ],
+    [
+     22.8,
+     44.9
+    ],
+    [
+     20.2,
+     44.6
+    ],
+    [
+     18.6,
+     45.4
+    ],
+    [
+     16.6,
+     46.4
+    ],
+    [
+     16.0,
+     48.5
+    ]
+   ]
+  },
+  "hungary_1490": {
+   "color": "#2e7d46",
+   "name": "The Kingdom of Hungary",
+   "sub": "Matthias Corvinus, c. 1490",
+   "pts": [
+    [
+     15.2,
+     48.6
+    ],
+    [
+     17.0,
+     49.0
+    ],
+    [
+     20.0,
+     49.7
+    ],
+    [
+     23.5,
+     49.3
+    ],
+    [
+     26.5,
+     48.4
+    ],
+    [
+     28.3,
+     47.4
+    ],
+    [
+     27.0,
+     45.9
+    ],
+    [
+     24.5,
+     44.6
+    ],
+    [
+     21.5,
+     43.6
+    ],
+    [
+     18.5,
+     42.8
+    ],
+    [
+     15.5,
+     44.6
+    ],
+    [
+     14.2,
+     45.8
+    ],
+    [
+     14.6,
+     47.2
+    ],
+    [
+     15.2,
+     48.6
+    ]
+   ]
+  },
+  "royal_hungary": {
+   "color": "#d9a441",
+   "name": "Royal Hungary",
+   "sub": "the Habsburg west",
+   "pts": [
+    [
+     16.0,
+     48.6
+    ],
+    [
+     18.0,
+     49.2
+    ],
+    [
+     20.5,
+     49.6
+    ],
+    [
+     22.6,
+     49.2
+    ],
+    [
+     23.2,
+     48.5
+    ],
+    [
+     21.8,
+     47.9
+    ],
+    [
+     20.0,
+     47.6
+    ],
+    [
+     18.2,
+     47.4
+    ],
+    [
+     16.8,
+     46.9
+    ],
+    [
+     16.0,
+     48.6
+    ]
+   ]
+  },
+  "ottoman_hungary": {
+   "color": "#1f6f6b",
+   "name": "Ottoman Hungary",
+   "sub": "the occupied middle",
+   "pts": [
+    [
+     18.2,
+     47.4
+    ],
+    [
+     20.0,
+     47.6
+    ],
+    [
+     21.8,
+     47.9
+    ],
+    [
+     22.4,
+     47.3
+    ],
+    [
+     22.6,
+     46.2
+    ],
+    [
+     21.5,
+     45.2
+    ],
+    [
+     19.5,
+     44.9
+    ],
+    [
+     18.3,
+     45.8
+    ],
+    [
+     18.2,
+     47.4
+    ]
+   ]
+  },
+  "transylvania": {
+   "color": "#7a5aa0",
+   "name": "Transylvania",
+   "sub": "the eastern principality",
+   "pts": [
+    [
+     22.4,
+     47.3
+    ],
+    [
+     21.8,
+     47.9
+    ],
+    [
+     23.2,
+     48.5
+    ],
+    [
+     25.5,
+     48.3
+    ],
+    [
+     27.6,
+     47.6
+    ],
+    [
+     28.0,
+     46.6
+    ],
+    [
+     26.2,
+     45.5
+    ],
+    [
+     23.8,
+     45.2
+    ],
+    [
+     22.6,
+     46.2
+    ],
+    [
+     22.4,
+     47.3
+    ]
+   ]
+  },
+  "hungary_1867": {
+   "color": "#2e7d46",
+   "name": "The Kingdom of Hungary",
+   "sub": "the Lands of the Crown of St Stephen, 1914",
+   "pts": [
+    [
+     13.9,
+     47.6
+    ],
+    [
+     15.8,
+     48.6
+    ],
+    [
+     18.0,
+     49.5
+    ],
+    [
+     21.0,
+     49.8
+    ],
+    [
+     24.0,
+     49.2
+    ],
+    [
+     26.8,
+     48.4
+    ],
+    [
+     28.4,
+     47.3
+    ],
+    [
+     28.2,
+     46.0
+    ],
+    [
+     25.8,
+     44.7
+    ],
+    [
+     23.0,
+     44.0
+    ],
+    [
+     20.5,
+     43.7
+    ],
+    [
+     18.2,
+     42.7
+    ],
+    [
+     15.2,
+     44.5
+    ],
+    [
+     13.8,
+     45.7
+    ],
+    [
+     13.9,
+     47.6
+    ]
+   ]
+  },
+  "hungary_1920": {
+   "color": "#e8c14a",
+   "name": "Hungary",
+   "sub": "after Trianon, 1920",
+   "pts": [
+    [
+     16.1,
+     47.9
+    ],
+    [
+     17.6,
+     48.4
+    ],
+    [
+     19.3,
+     48.6
+    ],
+    [
+     21.2,
+     48.7
+    ],
+    [
+     22.6,
+     48.4
+    ],
+    [
+     23.0,
+     47.8
+    ],
+    [
+     22.3,
+     47.2
+    ],
+    [
+     21.2,
+     46.9
+    ],
+    [
+     20.0,
+     46.1
+    ],
+    [
+     18.6,
+     45.9
+    ],
+    [
+     17.0,
+     46.3
+    ],
+    [
+     16.2,
+     46.9
+    ],
+    [
+     16.1,
+     47.9
+    ]
+   ]
+  }
+ }
+}

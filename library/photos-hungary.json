@@ -1,0 +1,61 @@
+{
+ "_doc": "Hungary photos for 'Why Was Hungary Once Three Times Bigger?' All seven pins are used in the script's PHOTOS block and photo scenes; each carries a drawn fallback in alt.",
+ "photos": [
+  {
+   "alt": "The drawn puszta scene: the sweep well and the farmstead on the endless plain.",
+   "id": "puszta_plain",
+   "must": [
+    "puszta"
+   ],
+   "q": "Hortobagy puszta Great Hungarian Plain sweep well"
+  },
+  {
+   "alt": "The drawn Esztergom scene: the basilica and its green dome on the hill over the Danube.",
+   "id": "esztergom_basilica",
+   "must": [
+    "esztergom"
+   ],
+   "q": "Esztergom Basilica Danube Hungary"
+  },
+  {
+   "alt": "The drawn Buda scene: the castle palace along the hill over the Danube.",
+   "id": "buda_castle",
+   "must": [
+    "buda"
+   ],
+   "q": "Buda Castle Budapest Danube"
+  },
+  {
+   "alt": "The drawn Eger scene: the castle walls and bastions above the town.",
+   "id": "eger_castle",
+   "must": [
+    "eger"
+   ],
+   "q": "Eger Castle Hungary fortress"
+  },
+  {
+   "alt": "The drawn Mohacs scene: the open field and its distant forest line.",
+   "id": "mohacs_memorial",
+   "must": [
+    "mohacs"
+   ],
+   "q": "Mohacs memorial battlefield Hungary 1526"
+  },
+  {
+   "alt": "The drawn Parliament scene: the neo-Gothic palace on the Danube at Budapest.",
+   "id": "budapest_parliament",
+   "must": [
+    "parliament"
+   ],
+   "q": "Hungarian Parliament Building Budapest Danube"
+  },
+  {
+   "alt": "The drawn Trianon chamber: the palace room and its long treaty table.",
+   "id": "trianon_palace",
+   "must": [
+    "trianon"
+   ],
+   "q": "Grand Trianon Palace Versailles"
+  }
+ ]
+}
