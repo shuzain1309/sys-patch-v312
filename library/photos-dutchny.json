@@ -1,53 +1,50 @@
-{
- "_doc": "Dutch New York photos for 'Why Did the Dutch Give Away New York?' All six pins are used in the script's PHOTOS block and photo scenes; new_amsterdam_view and medway_raid are reuses of the Netherlands production's already-fetched pins (do not re-fetch); each pin carries a drawn fallback in alt.",
- "photos": [
-  {
-   "id": "new_amsterdam_view",
-   "q": "New Amsterdam 1660 view Dutch New York",
-   "must": [
-    "amsterdam"
-   ],
-   "alt": "The drawn New Orange scene: Fort Amsterdam, the gabled town and the wall above the harbour quay."
-  },
-  {
-   "id": "breda_castle",
-   "q": "Breda Castle Netherlands",
-   "must": [
-    "breda"
-   ],
-   "alt": "The drawn Breda chamber: stone walls, tall windows, and the orange and red banners of the two delegations."
-  },
-  {
-   "id": "westminster_palace",
-   "q": "Palace of Westminster London Thames",
-   "must": [
-    "westminster"
-   ],
-   "alt": "The drawn Westminster chamber: dark panelling and the tall window on the Thames."
-  },
-  {
-   "id": "suriname_plantation",
-   "q": "Suriname plantation house",
-   "must": [
-    "suriname"
-   ],
-   "alt": "The drawn Suriname scene: the great house on its rise, the cane fields and the smoking boiling house."
-  },
-  {
-   "id": "manhattan_today",
-   "q": "Lower Manhattan skyline New York Harbor",
-   "must": [
-    "manhattan"
-   ],
-   "alt": "The drawn New Orange harbour scene: the fort, the town and the water band at the quay."
-  },
-  {
-   "id": "medway_raid",
-   "q": "Raid on the Medway 1667 painting Chatham",
-   "must": [
-    "medway"
-   ],
-   "alt": "The drawn Statia roadstead scene: the Dutch fleet at anchor under the island."
-  }
- ]
-}
+[
+ {
+  "id": "new_amsterdam_view",
+  "q": "New Amsterdam 1660 view Dutch New York",
+  "must": [
+   "amsterdam"
+  ],
+  "alt": "The drawn New Orange scene: Fort Amsterdam, the gabled town and the wall above the harbour quay."
+ },
+ {
+  "id": "breda_castle",
+  "q": "Breda Castle Netherlands",
+  "must": [
+   "breda"
+  ],
+  "alt": "The drawn Breda chamber: stone walls, tall windows, and the orange and red banners of the two delegations."
+ },
+ {
+  "id": "westminster_palace",
+  "q": "Palace of Westminster London Thames",
+  "must": [
+   "westminster"
+  ],
+  "alt": "The drawn Westminster chamber: dark panelling and the tall window on the Thames."
+ },
+ {
+  "id": "suriname_plantation",
+  "q": "Suriname plantation house",
+  "must": [
+   "suriname"
+  ],
+  "alt": "The drawn Suriname scene: the great house on its rise, the cane fields and the smoking boiling house."
+ },
+ {
+  "id": "manhattan_today",
+  "q": "Lower Manhattan skyline New York Harbor",
+  "must": [
+   "manhattan"
+  ],
+  "alt": "The drawn New Orange harbour scene: the fort, the town and the water band at the quay."
+ },
+ {
+  "id": "medway_raid",
+  "q": "Raid on the Medway 1667 painting Chatham",
+  "must": [
+   "medway"
+  ],
+  "alt": "The drawn Statia roadstead scene: the Dutch fleet at anchor under the island."
+ }
+]
