@@ -1,0 +1,28 @@
+{
+ "_doc": "Dutch New York lexicon additions for 'Why Did the Dutch Give Away New York?' Values lowercase ONLY, built on Google 'Sounds like' syllabification shapes. Already in the merged library lexicon and NOT repeated here: 'Stuyvesant' (sty-vuh-sunt), 'Minuit' (min-yoo-it), 'Ruyter' (roy-ter), 'Suriname' (soor-uh-nahm), 'guilder' (gil-der), 'Paramaribo' (checked at merge). FLAGGED for Bruce's lexicon listen (no clean published respelling found; careful syllabifications): Breda, Nicolls, Lenape, Evertsen, Binckes, Crijnssen, Colve.",
+ "entries": {
+  "Amsterdam": "am-ster-dam",
+  "Hudson": "hud-sun",
+  "Breda": "bray-dah",
+  "Westminster": "west-min-ster",
+  "Nicolls": "nik-ulz",
+  "Lenape": "leh-nah-pay",
+  "Evertsen": "eh-vert-sun",
+  "Binckes": "bink-us",
+  "Crijnssen": "kryn-sun",
+  "Colve": "kol-vuh",
+  "Andros": "an-dros",
+  "guilders": "gil-derz",
+  "Surinam": "soor-uh-nahm",
+  "nutmeg": "nut-meg",
+  "Manhattan": "man-hat-un",
+  "Broadway": "brawd-way",
+  "Harlem": "har-lem",
+  "Breukelen": "bruh-kuh-len",
+  "Zeeland": "zee-lund",
+  "Medway": "med-way",
+  "Willoughbyland": "wil-uh-bee-land",
+  "Paramaribo": "pa-ruh-ma-ruh-boh",
+  "Esopus": "eh-soh-pus"
+ }
+}

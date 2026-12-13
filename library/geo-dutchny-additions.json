@@ -1,0 +1,216 @@
+{
+ "_doc": "Dutch New York additions for 'Why Did the Dutch Give Away New York?' (1624-1674). Drawn fresh for this production: suriname_coast (the Dutch sugar coast the Dutch kept), run_island (the nutmeg island), new_england_1674 and england_1674 (the 1670s shapes). TRAPS NEVER USED: 'new_york' (the modern free state) is not New Netherland; the library 'england' is the Anglo-Saxon kingdoms shape, not 1674 England; 'channel_crossing_hyw' is a Hundred Years' War line, not an Anglo-Dutch route. Reused as-is: regions new_netherland and dutch_republic; pins New York, Albany, Amsterdam, London, Paramaribo, Banda Islands, Boston. All pts are coordinate ARRAYS; rings machine-checked: 0 self-intersections; every script label anchor point-in-polygon verified.",
+ "places": {
+  "Breda": [
+   5.78,
+   51.59
+  ],
+  "Westminster": [
+   -0.13,
+   51.5
+  ],
+  "Run Island": [
+   129.68,
+   -4.56
+  ]
+ },
+ "regions": {
+  "suriname_coast": {
+   "color": "#e07b2a",
+   "name": "Suriname",
+   "sub": "",
+   "pts": [
+    [
+     -57.2,
+     5.6
+    ],
+    [
+     -55.5,
+     6.05
+    ],
+    [
+     -53.9,
+     5.95
+    ],
+    [
+     -53.95,
+     5.0
+    ],
+    [
+     -54.6,
+     4.2
+    ],
+    [
+     -55.8,
+     3.9
+    ],
+    [
+     -56.9,
+     4.4
+    ],
+    [
+     -57.3,
+     5.0
+    ]
+   ]
+  },
+  "run_island": {
+   "color": "#e07b2a",
+   "name": "Run",
+   "sub": "",
+   "pts": [
+    [
+     129.55,
+     -4.47
+    ],
+    [
+     129.8,
+     -4.47
+    ],
+    [
+     129.83,
+     -4.64
+    ],
+    [
+     129.57,
+     -4.66
+    ]
+   ]
+  },
+  "new_england_1674": {
+   "color": "#8c2f26",
+   "name": "New England",
+   "sub": "",
+   "pts": [
+    [
+     -73.7,
+     40.55
+    ],
+    [
+     -72.0,
+     41.05
+    ],
+    [
+     -70.75,
+     41.7
+    ],
+    [
+     -70.0,
+     42.85
+    ],
+    [
+     -68.85,
+     44.3
+    ],
+    [
+     -67.1,
+     44.85
+    ],
+    [
+     -67.9,
+     45.35
+    ],
+    [
+     -69.6,
+     45.4
+    ],
+    [
+     -71.3,
+     44.6
+    ],
+    [
+     -72.4,
+     43.3
+    ],
+    [
+     -73.35,
+     42.2
+    ],
+    [
+     -73.9,
+     41.2
+    ]
+   ]
+  },
+  "england_1674": {
+   "color": "#8c2f26",
+   "name": "England",
+   "sub": "",
+   "pts": [
+    [
+     -5.05,
+     50.05
+    ],
+    [
+     -1.75,
+     50.75
+    ],
+    [
+     1.4,
+     51.15
+    ],
+    [
+     1.35,
+     52.95
+    ],
+    [
+     -0.5,
+     54.55
+    ],
+    [
+     -2.2,
+     57.65
+    ],
+    [
+     -4.8,
+     58.6
+    ],
+    [
+     -5.15,
+     57.0
+    ],
+    [
+     -4.75,
+     54.4
+    ],
+    [
+     -3.05,
+     53.35
+    ],
+    [
+     -5.28,
+     51.9
+    ],
+    [
+     -5.3,
+     50.35
+    ]
+   ]
+  }
+ },
+ "lines": {
+  "hudson_river": {
+   "color": "#59d0ff",
+   "name": "the Hudson River",
+   "width": 6,
+   "pts": [
+    [
+     -73.76,
+     42.65
+    ],
+    [
+     -73.9,
+     41.6
+    ],
+    [
+     -73.97,
+     40.95
+    ],
+    [
+     -74.01,
+     40.71
+    ]
+   ]
+  }
+ }
+}
