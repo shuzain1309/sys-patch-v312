@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths: ['src/remotion/current_script.tsx.enc']
   workflow_dispatch:
+    inputs:
+      mode: {description: "test = render only, no upload; main = upload scheduled/private", default: "test"}
+      publish_at: {description: "UTC ISO time to go public, e.g. 2026-12-17T23:30:00Z (empty = stay private)", default: ""}
 concurrency:
   group: build
   cancel-in-progress: false
@@ -77,7 +80,7 @@ jobs:
           sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.list
           for i in 1 2 3; do sudo apt-get update -y && break || sleep 5; done
           sudo apt-get install -y -o Dir::Cache::Archives=$HOME/apt-archives -o APT::Sandbox::User=root espeak-ng ffmpeg libsndfile1
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r src/tts/requirements.txt -c src/tts/constraints.txt
           python -m spacy download en_core_web_sm
           python -c "import spacy; spacy.load('en_core_web_sm'); print('spacy ok', spacy.__version__)"
@@ -237,6 +240,8 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+      YT_PUBLISH_AT: ${{ inputs.publish_at }}
+      MODE: ${{ inputs.mode }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -285,8 +290,25 @@ jobs:
         run: |
           ffmpeg -y -loglevel error -i video.mp4 -i mix.m4a -c:v copy -c:a copy -shortest final.mp4
           ls -lh final.mp4
-      - name: Upload to Google Drive
+      - name: Upload to YouTube (video + captions + metadata)
+        if: env.YT_REFRESH_TOKEN != '' && env.MODE != 'test'
+        run: |
+          pip install --quiet google-api-python-client google-auth
+          python src/ci/youtube_upload.py final.mp4 out/seo.json out/captions.srt
+      - name: Set designed thumbnail (if provided)
+        continue-on-error: true
+        if: env.YT_REFRESH_TOKEN != '' && env.MODE != 'test'
+        run: |
+          if [ -f src/remotion/thumb.jpg.enc ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -md sha256 -in src/remotion/thumb.jpg.enc -out thumb.jpg -pass env:SCRIPT_KEY
+            pip install --quiet google-api-python-client google-auth
+            python src/ci/thumb_set.py thumb.jpg out/seo.json
+          else
+            echo "no designed thumbnail provided"
+          fi
+      - name: Upload to Google Drive (backup only, never blocks publish)
         id: drive
+        continue-on-error: true
         if: env.RCLONE_CONF != ''
         run: |
           if ! command -v rclone >/dev/null; then
@@ -310,8 +332,3 @@ jobs:
           git config user.name github-actions; git config user.email actions@users.noreply.github.com
           git pull --rebase --autostash -q || true
           git add status.enc && git commit -qm "sync" && git push || echo "::warning::could not publish status.enc"
-      - name: Upload to YouTube (video + captions + metadata)
-        if: env.YT_REFRESH_TOKEN != ''
-        run: |
-          pip install --quiet google-api-python-client google-auth
-          python src/ci/youtube_upload.py final.mp4 out/seo.json out/captions.srt
