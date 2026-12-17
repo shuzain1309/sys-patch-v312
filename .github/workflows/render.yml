@@ -1,9 +1,8 @@
 
 name: build-assets
 on:
-  push:
-    branches: [main]
-    paths: ['src/remotion/current_script.tsx.enc']
+  # dispatch-only (2026-12-18): a script push must not auto-upload unscheduled;
+  # automation dispatches mode=test, then mode=main with publish_at.
   workflow_dispatch:
     inputs:
       mode: {description: "test = render only, no upload; main = upload scheduled/private", default: "test"}
