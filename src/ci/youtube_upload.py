@@ -28,9 +28,11 @@ for t in seo.get("tags", []):  # YouTube limit: about 500 characters across all 
 body = {
     "snippet": {"title": seo["title"][:100], "description": seo["description"][:4900], "tags": tags,
                 "categoryId": str(seo.get("categoryId", "27")), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-    "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "private"), "selfDeclaredMadeForKids": False,
+    "status": {"privacyStatus": "private" if os.environ.get("YT_PUBLISH_AT") else os.environ.get("YT_PRIVACY", "private"), "selfDeclaredMadeForKids": False,
                "containsSyntheticMedia": os.environ.get("YT_SYNTHETIC", "true").lower() == "true"},
 }
+if os.environ.get("YT_PUBLISH_AT"):
+    body["status"]["publishAt"] = os.environ["YT_PUBLISH_AT"]
 
 
 def insert(b):
@@ -57,3 +59,18 @@ yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language
                      media_body=MediaFileUpload(srt, mimetype="application/octet-stream")).execute()
 print("captions uploaded")
 json.dump({"id": vid, "url": f"https://youtu.be/{vid}"}, open("out/youtube.json", "w"))
+open("out/video_id.txt", "w").write(vid)
+print("video url https://youtu.be/" + vid)
+playlist = seo.get("playlist")
+if playlist:
+    try:
+        items = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", [])
+        match = next((i for i in items if i["snippet"]["title"].strip().lower() == playlist.strip().lower()), None)
+        if match:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": match["id"],
+                "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            print("added to playlist", playlist)
+        else:
+            print("::warning::playlist not found:", playlist, "| available:", [i["snippet"]["title"] for i in items])
+    except Exception as e:
+        print("::warning::playlist insert failed:", str(e)[:300])
