@@ -1,0 +1,44 @@
+[
+  {
+    "id": "william_portrait",
+    "q": "William III of Orange portrait painting armour",
+    "must": [
+      "william"
+    ],
+    "alt": "The drawn Hague court scene: the prince in armour with the orange sash, slight and asthmatic as the portraits show him."
+  },
+  {
+    "id": "torbay_memorial",
+    "q": "Brixham Torbay William of Orange landing memorial",
+    "must": [
+      "brixham"
+    ],
+    "alt": "The drawn Torbay scene: the bay, the little town under its hill, and the fleet in the water band."
+  },
+  {
+    "id": "exeter_cathedral",
+    "q": "Exeter Cathedral west front towers",
+    "must": [
+      "exeter",
+      "cathedral"
+    ],
+    "alt": "The drawn Exeter scene: the cathedral's two Norman towers over the close and the gabled houses."
+  },
+  {
+    "id": "westminster_palace",
+    "q": "Palace of Westminster London Thames",
+    "must": [
+      "westminster"
+    ],
+    "alt": "The drawn Westminster Hall scene: hammerbeam roof lines, the tall west window, the red and orange banners."
+  },
+  {
+    "id": "bill_rights",
+    "q": "Bill of Rights 1689 document England",
+    "must": [
+      "bill",
+      "rights"
+    ],
+    "alt": "The drawn Bill of Rights prop: the long parchment roll on the Westminster table, its great seal at its foot."
+  }
+]

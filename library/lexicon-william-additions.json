@@ -1,0 +1,24 @@
+{
+ "_doc": "Dutch William lexicon additions for 'Why Did a Dutch Prince Take England's Throne?' Values lowercase ONLY, built on Google 'Sounds like' syllabification shapes. Already in the merged library lexicon and NOT repeated here: 'Westminster' (west-min-ster), 'Amsterdam' (am-ster-dam), 'guilder' (gil-der). FLAGGED for Bruce's lexicon listen (no clean published respelling found; careful syllabifications): Torbay, Brixham, Stadholder, Boyne, Oldbridge, Danby, Sunderland.",
+ "entries": {
+  "Torbay": "tor-bay",
+  "Brixham": "brix-um",
+  "Exeter": "ex-uh-ter",
+  "Whitehall": "wyte-hawl",
+  "Stadholder": "stat-hohl-der",
+  "Boyne": "boyn",
+  "Oldbridge": "ohld-brij",
+  "Devon": "dev-un",
+  "Rochester": "roch-es-ter",
+  "Salisbury": "sawlz-buh-ree",
+  "Dover": "doh-ver",
+  "Danby": "dan-bee",
+  "Sunderland": "sun-der-lund",
+  "Churchill": "church-il",
+  "Anne": "an",
+  "Orange": "or-inj",
+  "Hague": "hayg",
+  "Glorious": "glor-ee-us",
+  "guilder": "gil-der"
+ }
+}
