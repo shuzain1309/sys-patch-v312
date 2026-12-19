@@ -70,7 +70,7 @@
  "Bourbon": "Boorbon",
  "Cacabelos": "Cakabaylos",
  "Niemen": "Nyemen",
- "Louisiana": "Looeezeeana",
+ "Louisiana": "loo-ee-zee-an-uh",
  "Sardinia": "Sardinia",
  "Mameluke": "Mamlook",
  "Chasseurs": "Shasoors",
@@ -1769,5 +1769,17 @@
  "Anne": "an",
  "Orange": "or-inj",
  "Hague": "hayg",
- "Glorious": "glor-ee-us"
+ "Glorious": "glor-ee-us",
+ "Enkhuizen": "enk-hoy-zen",
+ "Euronext": "yoor-oh-next",
+ "Haarlem": "har-lem",
+ "Hoorn": "horn",
+ "Keyser": "ky-zer",
+ "Law": "law",
+ "Maire": "mair",
+ "Middelburg": "mid-del-burg",
+ "Oldenbarnevelt": "ohl-den-bar-nuh-velt",
+ "Rokin": "roh-kin",
+ "Vega": "vay-guh",
+ "Wisselbank": "vis-sel-bank"
 }

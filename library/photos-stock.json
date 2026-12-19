@@ -1,0 +1,35 @@
+[
+  {
+    "alt": "The drawn exchange courtyard scene: the colonnade, the clock tower, and the brokers at their pillars.",
+    "id": "amsterdam_exchange",
+    "must": [
+      "amsterdam"
+    ],
+    "q": "Amsterdam stock exchange courtyard painting Emanuel de Witte"
+  },
+  {
+    "alt": "The drawn share receipt prop: the parchment sheet on the counting-house desk, its red seal whole.",
+    "id": "voc_share",
+    "must": [
+      "share"
+    ],
+    "q": "VOC share certificate 1606 oldest share receipt Dutch East India Company"
+  },
+  {
+    "alt": "The drawn tulip auction scene: the striped tulips in their pot on the tavern table, the bulbs beside them.",
+    "id": "tulip_painting",
+    "must": [
+      "tulip"
+    ],
+    "q": "tulip still life painting seventeenth century Dutch"
+  },
+  {
+    "alt": "The drawn 1611 exchange scene: the courtyard ringed with covered walks, designed by Hendrick de Keyser.",
+    "id": "exchange_building_1611",
+    "must": [
+      "amsterdam",
+      "exchange"
+    ],
+    "q": "Amsterdam stock exchange building 1611 Hendrick de Keyser engraving"
+  }
+]
