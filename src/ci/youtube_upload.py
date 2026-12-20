@@ -1,10 +1,18 @@
 """Upload final video + captions to YouTube (Data API v3). Usage: youtube_upload.py video.mp4 seo.json captions.srt
-Secrets (env): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.  Optional: YT_PRIVACY (private|unlisted|public, default private),
-YT_SYNTHETIC (true|false, default true: tells YouTube the voice is synthetic).
+Secrets (env): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.  Optional: YT_PRIVACY (private|unlisted|public, default private).
 NOTE: videos uploaded through an unaudited API project are forced to private by YouTube; publish from Studio, or pass the API compliance audit."""
 import json
 import os
 import sys
+
+def normalize_description(s):
+    """Turn literal escape sequences stored in metadata into real newlines."""
+    s = str(s or "")
+    s = s.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\\r", "\n")
+    s = s.replace("/n/n", "\n\n")
+    import re as _re
+    return _re.sub(r"(?<=\s)/n(?=\s|$)", "\n", s)
+
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -26,10 +34,10 @@ for t in seo.get("tags", []):  # YouTube limit: about 500 characters across all 
         break
     tags.append(t); total += len(t) + 1
 body = {
-    "snippet": {"title": seo["title"][:100], "description": seo["description"][:4900], "tags": tags,
+    "snippet": {"title": seo["title"][:100], "description": normalize_description(seo["description"])[:4900], "tags": tags,
                 "categoryId": str(seo.get("categoryId", "27")), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
     "status": {"privacyStatus": "private" if os.environ.get("YT_PUBLISH_AT") else os.environ.get("YT_PRIVACY", "private"), "selfDeclaredMadeForKids": False,
-               "containsSyntheticMedia": os.environ.get("YT_SYNTHETIC", "true").lower() == "true"},
+               },
 }
 if os.environ.get("YT_PUBLISH_AT"):
     body["status"]["publishAt"] = os.environ["YT_PUBLISH_AT"]
@@ -45,14 +53,7 @@ def insert(b):
     return resp
 
 
-try:
-    resp = insert(body)
-except HttpError as e:
-    if "containsSyntheticMedia" in str(e):  # older API surface: retry without the flag
-        body["status"].pop("containsSyntheticMedia")
-        resp = insert(body)
-    else:
-        raise
+resp = insert(body)
 vid = resp["id"]
 print("video id", vid, "privacy", body["status"]["privacyStatus"])
 yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
