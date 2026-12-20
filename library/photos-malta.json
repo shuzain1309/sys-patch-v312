@@ -1,0 +1,50 @@
+[
+  {
+    "id": "suleiman_portrait",
+    "q": "Suleiman the Magnificent portrait painting turban",
+    "must": [
+      "suleiman"
+    ],
+    "alt": "The drawn divan scene: Suleiman in white turban and kaftan on the dais."
+  },
+  {
+    "id": "lavalette_portrait",
+    "q": "Jean Parisot de Valette portrait Grand Master Malta painting",
+    "must": [
+      "valette"
+    ],
+    "alt": "The drawn Birgu scene: La Valette in black habit with white cross."
+  },
+  {
+    "id": "siege_painting",
+    "q": "Perez d'Aleccio siege of Malta 1565 fresco painting",
+    "must": [
+      "malta"
+    ],
+    "alt": "The drawn harbour board with the ring of batteries closing."
+  },
+  {
+    "id": "fort_st_elmo",
+    "q": "Fort St Elmo Valletta Malta harbour",
+    "must": [
+      "elmo"
+    ],
+    "alt": "The drawn St Elmo backdrop: star fort on its point."
+  },
+  {
+    "id": "grand_harbour_today",
+    "q": "Grand Harbour Malta Valletta Birgu aerial",
+    "must": [
+      "harbour"
+    ],
+    "alt": "The drawn Grand Harbour backdrop, Sciberras left, Birgu right."
+  },
+  {
+    "id": "valletta_today",
+    "q": "Valletta Malta bastions skyline harbour",
+    "must": [
+      "valletta"
+    ],
+    "alt": "The drawn modern Valletta backdrop over the harbour."
+  }
+]
