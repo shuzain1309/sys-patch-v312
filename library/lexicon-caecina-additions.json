@@ -1,0 +1,31 @@
+{
+ "_doc": "Caecina lexicon additions. Values lowercase ONLY, Google Sounds-like shapes. Already in repo lexicon: Arminius, Varus, Kalkriese, Ems. Only hard names actually spoken in narration are added. Flagged for lexicon listen: Caecina, Inguiomerus, Thusnelda, pontes longi.",
+ "entries": {
+  "Caecina": "ky-kee-nuh",
+  "Germanicus": "jer-man-uh-kus",
+  "Cherusci": "keh-roos-kee",
+  "Chatti": "kat-ee",
+  "Marsi": "mar-see",
+  "Bructeri": "brook-ter-ee",
+  "Segestes": "seh-jes-teez",
+  "Thusnelda": "thoos-nel-duh",
+  "Tiberius": "ty-beer-ee-us",
+  "Tacitus": "tas-uh-tus",
+  "Vetera": "vet-er-uh",
+  "Inguiomerus": "in-gwee-oh-mer-us",
+  "Stertinius": "ster-tin-ee-us",
+  "Teutoburg": "toy-toh-burg",
+  "Agrippina": "ag-ruh-pee-nuh",
+  "Chauci": "kow-kee",
+  "Frisii": "free-zee-ee",
+  "Segimundus": "seh-juh-mun-dus",
+  "Mogontiacum": "moh-gon-tee-ah-kum",
+  "pontes": "pon-teez",
+  "longi": "lon-jee",
+  "Amisia": "uh-miz-ee-uh",
+  "Luppia": "lup-ee-uh",
+  "aquila": "ah-kwil-uh",
+  "pilum": "pee-lum",
+  "framea": "fray-mee-uh"
+ }
+}

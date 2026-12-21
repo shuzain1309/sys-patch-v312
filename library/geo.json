@@ -3096,6 +3096,34 @@
   "Cyprus": [
    33.0,
    35.1
+  ],
+  "Vetera": [
+   6.45,
+   51.66
+  ],
+  "Mogontiacum": [
+   8.27,
+   50.0
+  ],
+  "Pontes Longi (approx)": [
+   7.0,
+   52.0
+  ],
+  "River Ems": [
+   7.4,
+   52.4
+  ],
+  "River Lippe": [
+   7.6,
+   51.7
+  ],
+  "River Weser": [
+   9.2,
+   52.4
+  ],
+  "Mattium (approx)": [
+   9.4,
+   51.2
   ]
  },
  "regions": {
@@ -11582,7 +11610,7 @@
    ]
   },
   "leon_1100": {
-   "name": "León",
+   "name": "Le\u00f3n",
    "sub": "c. 1100",
    "color": "#9a7b2d",
    "pts": [
@@ -17258,7 +17286,7 @@
   "bulgaria_681": {
    "color": "#a52a21",
    "name": "Bulgaria",
-   "sub": "Asparuh’s Bulgaria, 681",
+   "sub": "Asparuh\u2019s Bulgaria, 681",
    "pts": [
     [
      23,
@@ -17444,7 +17472,7 @@
   "bulgaria_samuel": {
    "color": "#a52a21",
    "name": "Bulgaria",
-   "sub": "Samuel’s Bulgaria, c. 1000",
+   "sub": "Samuel\u2019s Bulgaria, c. 1000",
    "pts": [
     [
      19.3,
@@ -23253,6 +23281,64 @@
      44.5
     ]
    ]
+  },
+  "cherusci_approx": {
+   "color": "#33512e",
+   "name": "Cherusci (approx)",
+   "sub": "AD 15",
+   "pts": [
+    [
+     8.6,
+     51.6
+    ],
+    [
+     9.2,
+     52.3
+    ],
+    [
+     10.2,
+     52.4
+    ],
+    [
+     10.6,
+     51.8
+    ],
+    [
+     10.0,
+     51.3
+    ],
+    [
+     9.0,
+     51.3
+    ]
+   ]
+  },
+  "chatti_approx": {
+   "color": "#7a5c2e",
+   "name": "Chatti (approx)",
+   "sub": "AD 15",
+   "pts": [
+    [
+     8.7,
+     50.6
+    ],
+    [
+     9.3,
+     51.2
+    ],
+    [
+     9.9,
+     51.1
+    ],
+    [
+     9.7,
+     50.5
+    ],
+    [
+     9.0,
+     50.3
+    ]
+   ]
   }
  },
  "lines": {
@@ -24519,7 +24605,7 @@
   },
   "line_3630": {
    "color": "#f2c230",
-   "name": "36°30′ line",
+   "name": "36\u00b030\u2032 line",
    "pts": [
     [
      -89.6,
@@ -26957,6 +27043,87 @@
     ]
    ],
    "width": 6
+  },
+  "ems_river": {
+   "color": "#4fb3e8",
+   "name": "River Ems (Amisia)",
+   "width": 7,
+   "pts": [
+    [
+     8.2,
+     51.8
+    ],
+    [
+     7.9,
+     52.1
+    ],
+    [
+     7.4,
+     52.4
+    ],
+    [
+     7.2,
+     52.8
+    ],
+    [
+     7.1,
+     53.3
+    ]
+   ]
+  },
+  "lippe_river": {
+   "color": "#4fb3e8",
+   "name": "River Lippe (Luppia)",
+   "width": 7,
+   "pts": [
+    [
+     8.7,
+     51.8
+    ],
+    [
+     8.1,
+     51.7
+    ],
+    [
+     7.6,
+     51.7
+    ],
+    [
+     7.0,
+     51.7
+    ],
+    [
+     6.6,
+     51.65
+    ]
+   ]
+  },
+  "weser_river": {
+   "color": "#4fb3e8",
+   "name": "River Weser (Visurgis)",
+   "width": 7,
+   "pts": [
+    [
+     9.6,
+     51.3
+    ],
+    [
+     9.4,
+     51.9
+    ],
+    [
+     9.2,
+     52.4
+    ],
+    [
+     9.0,
+     52.9
+    ],
+    [
+     8.6,
+     53.4
+    ]
+   ]
   }
  }
 }

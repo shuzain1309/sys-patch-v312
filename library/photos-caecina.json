@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hermann_monument",
+  "q": "Hermannsdenkmal Arminius monument Detmold statue",
+  "must": [
+   "hermann"
+  ],
+  "alt": "The drawn Cherusci banner before the night forest."
+ },
+ {
+  "id": "kalkriese_mask",
+  "q": "Kalkriese iron face mask Roman museum",
+  "must": [
+   "kalkriese"
+  ],
+  "alt": "The drawn Teutoburg backdrop with burial mounds. Licence risk flagged in inventory; fallback is the drawn scene."
+ },
+ {
+  "id": "trajans_column",
+  "q": "Trajan Column legionaries marching camp relief Rome",
+  "must": [
+   "trajan"
+  ],
+  "alt": "The drawn camp board in its sleeping state."
+ },
+ {
+  "id": "rhine_river",
+  "q": "Rhine river Xanten Vetera Germany bank",
+  "must": [
+   "rhine"
+  ],
+  "alt": "The drawn Rhine backdrop with timber bridge."
+ },
+ {
+  "id": "teutoburg_forest",
+  "q": "Teutoburg Forest Germany woodland hills",
+  "must": [
+   "teutoburg"
+  ],
+  "alt": "The drawn Teutoburg backdrop: wooded ridge over the plain."
+ },
+ {
+  "id": "tacitus_bust",
+  "q": "Tacitus bust statue historian portrait",
+  "must": [
+   "tacitus"
+  ],
+  "alt": "The drawn tent interior: the account written down a lifetime later."
+ }
+]
