@@ -13,7 +13,8 @@
   "must": [
    "kalkriese"
   ],
-  "alt": "The drawn Teutoburg backdrop with burial mounds. Licence risk flagged in inventory; fallback is the drawn scene."
+  "alt": "The drawn Teutoburg backdrop with burial mounds. Licence risk flagged in inventory; fallback is the drawn scene.",
+  "file": "File:Hermann (Arminius) at the battle of the Teutoburg Forest in 9 CE by Peter Jannsen, 1873, with painting creases and damage removed.jpg"
  },
  {
   "id": "trajans_column",
@@ -21,7 +22,8 @@
   "must": [
    "trajan"
   ],
-  "alt": "The drawn camp board in its sleeping state."
+  "alt": "The drawn camp board in its sleeping state.",
+  "file": "File:Colonna Traiana Santissimo Nome di Maria dome Rome.jpg"
  },
  {
   "id": "rhine_river",
@@ -29,7 +31,8 @@
   "must": [
    "rhine"
   ],
-  "alt": "The drawn Rhine backdrop with timber bridge."
+  "alt": "The drawn Rhine backdrop with timber bridge.",
+  "file": "File:Leitdamm Xanten-Rhein 1987-04-10 HB11073.jpg"
  },
  {
   "id": "teutoburg_forest",
@@ -37,7 +40,8 @@
   "must": [
    "teutoburg"
   ],
-  "alt": "The drawn Teutoburg backdrop: wooded ridge over the plain."
+  "alt": "The drawn Teutoburg backdrop: wooded ridge over the plain.",
+  "file": "File:Menke - Am Fusse des Hermannsdenkmals.jpeg"
  },
  {
   "id": "tacitus_bust",
@@ -45,6 +49,7 @@
   "must": [
    "tacitus"
   ],
-  "alt": "The drawn tent interior: the account written down a lifetime later."
+  "alt": "The drawn tent interior: the account written down a lifetime later.",
+  "file": "File:Terni, busto di tacito.jpg"
  }
 ]
