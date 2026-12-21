@@ -1,0 +1,28 @@
+name: thumb-apply
+on:
+  workflow_dispatch:
+    inputs:
+      video_id: {description: "existing video id", required: true}
+permissions:
+  contents: read
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      SCRIPT_KEY: ${{ secrets.SCRIPT_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      VIDEO_ID: ${{ inputs.video_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply image
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -md sha256 -in src/remotion/thumb.jpg.enc -out thumb.jpg -pass env:SCRIPT_KEY
+          mkdir -p out
+          printf '%s' "$VIDEO_ID" > out/video_id.txt
+          printf '{}' > out/seo.json
+          pip install --quiet google-api-python-client google-auth
+          python src/ci/thumb_set.py thumb.jpg out/seo.json | tee apply.log
+          grep -q "thumbnail set on $VIDEO_ID" apply.log
