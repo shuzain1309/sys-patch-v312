@@ -1,0 +1,52 @@
+[
+ {
+  "id": "medinet_habu",
+  "q": "Medinet Habu Ramesses III Sea Peoples relief naval battle",
+  "must": [
+   "medinet"
+  ],
+  "alt": "The drawn pentapolis board in its arrival state.",
+  "file": "File:Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg"
+ },
+ {
+  "id": "ashdod_ruins",
+  "q": "Tel Ashdod ancient Philistine city ruins excavation",
+  "must": [
+   "ashdod"
+  ],
+  "alt": "The drawn dig backdrop with stone walls."
+ },
+ {
+  "id": "bichrome_pottery",
+  "q": "Philistine bichrome pottery red black white slip museum",
+  "must": [
+   "philistine",
+   "pottery"
+  ],
+  "alt": "The drawn bichrome pottery prop. LICENCE RISK: best-known Commons file is CC BY-SA (avoid); fetch must return PD/CC0/CC-BY or parent drops to drawn prop."
+ },
+ {
+  "id": "ekron_inscription",
+  "q": "Ekron inscription Ikausu Achish Israel Museum",
+  "must": [
+   "ekron"
+  ],
+  "alt": "The drawn inscription block prop. CC0 Gary Todd photo exists on Commons; verify credit JSON."
+ },
+ {
+  "id": "ashkelon_ruins",
+  "q": "Ashkelon ancient city ruins coast Israel",
+  "must": [
+   "ashkelon"
+  ],
+  "alt": "The drawn coast backdrop at dusk."
+ },
+ {
+  "id": "gaza_coast",
+  "q": "Gaza Mediterranean coast beach shoreline",
+  "must": [
+   "gaza"
+  ],
+  "alt": "The drawn coast backdrop at dusk."
+ }
+]
