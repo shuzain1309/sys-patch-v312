@@ -44,7 +44,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {name: shortmeta-${{ inputs.slot }}, path: .}
+        with:
+          name: shortmeta-${{ inputs.slot }}
+          path: .
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -76,9 +78,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {name: shortmeta-${{ inputs.slot }}, path: .}
+        with:
+          name: shortmeta-${{ inputs.slot }}
+          path: .
       - uses: actions/download-artifact@v4
-        with: {name: shortclips-${{ inputs.slot }}, path: clips}
+        with:
+          name: shortclips-${{ inputs.slot }}
+          path: clips
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: Install audio tools
@@ -94,13 +100,25 @@ jobs:
           mkdir -p public/audio/sfx public/audio/music public/photos
           [ -f public/audio/manifest.json ] || python3 -c "import json;m=json.load(open('audio-mix.json'));json.dump({'sfx':{},'music':{},'levels':{k:v for k,v in m.items() if not k.startswith('_')}},open('public/audio/manifest.json','w'))"
       - uses: actions/upload-artifact@v4
-        with: {name: shorttimings-${{ inputs.slot }}, path: public/timings.json, retention-days: 1}
+        with:
+          name: shorttimings-${{ inputs.slot }}
+          path: public/timings.json
+          retention-days: 1
       - uses: actions/upload-artifact@v4
-        with: {name: shortnarration-${{ inputs.slot }}, path: public/narration.mp3, retention-days: 1}
+        with:
+          name: shortnarration-${{ inputs.slot }}
+          path: public/narration.mp3
+          retention-days: 1
       - uses: actions/upload-artifact@v4
-        with: {name: shortaudio-${{ inputs.slot }}, path: public/audio, retention-days: 1}
+        with:
+          name: shortaudio-${{ inputs.slot }}
+          path: public/audio
+          retention-days: 1
       - uses: actions/upload-artifact@v4
-        with: {name: shortout-${{ inputs.slot }}, path: out, retention-days: 1}
+        with:
+          name: shortout-${{ inputs.slot }}
+          path: out
+          retention-days: 1
   render:
     needs: [check, merge]
     runs-on: ubuntu-24.04
@@ -112,11 +130,17 @@ jobs:
           SCRIPT_KEY: ${{ secrets.SCRIPT_KEY }}
         run: openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -md sha256 -in src/remotion/short_${{ inputs.slot }}.tsx.enc -out src/remotion/current_script.tsx -pass env:SCRIPT_KEY
       - uses: actions/download-artifact@v4
-        with: {name: shorttimings-${{ inputs.slot }}, path: public}
+        with:
+          name: shorttimings-${{ inputs.slot }}
+          path: public
       - uses: actions/download-artifact@v4
-        with: {name: shortnarration-${{ inputs.slot }}, path: public}
+        with:
+          name: shortnarration-${{ inputs.slot }}
+          path: public
       - uses: actions/download-artifact@v4
-        with: {name: shortaudio-${{ inputs.slot }}, path: public/audio}
+        with:
+          name: shortaudio-${{ inputs.slot }}
+          path: public/audio
       - uses: actions/setup-node@v4
         with: {node-version: 20}
       - uses: actions/cache@v4
@@ -158,11 +182,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {name: shortrender-${{ inputs.slot }}, path: render}
+        with:
+          name: shortrender-${{ inputs.slot }}
+          path: render
       - uses: actions/download-artifact@v4
-        with: {name: shortnarration-${{ inputs.slot }}, path: audio}
+        with:
+          name: shortnarration-${{ inputs.slot }}
+          path: audio
       - uses: actions/download-artifact@v4
-        with: {name: shortout-${{ inputs.slot }}, path: out}
+        with:
+          name: shortout-${{ inputs.slot }}
+          path: out
       - name: Master loudness to -14 LUFS and mux
         run: |
           sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.list
