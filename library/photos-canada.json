@@ -1,0 +1,51 @@
+[
+ {
+  "id": "banff_rockies",
+  "q": "Banff Moraine Lake Rocky Mountains Canada landscape",
+  "must": [
+   "banff"
+  ],
+  "alt": "The drawn boreal backdrop. LICENCE RISK: modern landscape photos often CC BY-SA; fetch must return PD/CC0/CC-BY or parent drops to drawn backdrop."
+ },
+ {
+  "id": "parliament_ottawa",
+  "q": "Parliament Hill Ottawa Centre Block Peace Tower",
+  "must": [
+   "parliament"
+  ],
+  "alt": "The drawn parliament_ca backdrop. LICENCE RISK: many Commons files CC BY-SA; verify credit JSON, PD/CC0/CC-BY only."
+ },
+ {
+  "id": "macdonald_portrait",
+  "q": "Sir John A Macdonald portrait prime minister Canada",
+  "must": [
+   "macdonald"
+  ],
+  "alt": "The drawn Macdonald actor with name card. Portrait is pre-1930, expect public domain; verify credit JSON."
+ },
+ {
+  "id": "cpr_last_spike",
+  "q": "Canadian Pacific Railway last spike Craigellachie 1885 photograph",
+  "must": [
+   "last",
+   "spike"
+  ],
+  "alt": "The drawn rail_ca locomotive. 1885 photograph, expect public domain; verify credit JSON."
+ },
+ {
+  "id": "prairie_homestead",
+  "q": "prairie homestead sod house Saskatchewan settlers photograph",
+  "must": [
+   "homestead"
+  ],
+  "alt": "The drawn prairie_ca backdrop with wheat. Early settler photos often PD; verify credit JSON."
+ },
+ {
+  "id": "toronto_skyline",
+  "q": "Toronto skyline CN Tower Lake Ontario",
+  "must": [
+   "toronto"
+  ],
+  "alt": "The drawn city_ca backdrop. LICENCE RISK: modern skyline photos often CC BY-SA; fetch must return PD/CC0/CC-BY or parent drops to drawn backdrop."
+ }
+]
