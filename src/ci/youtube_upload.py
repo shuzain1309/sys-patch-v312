@@ -59,6 +59,12 @@ print("video id", vid, "privacy", body["status"]["privacyStatus"])
 yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
                      media_body=MediaFileUpload(srt, mimetype="application/octet-stream")).execute()
 print("captions uploaded")
+if len(sys.argv) > 4 and os.path.exists(sys.argv[4]):
+    try:
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(sys.argv[4], mimetype="image/jpeg")).execute()
+        print("thumbnail set")
+    except Exception as e:
+        print("::warning::thumbnail set failed:", str(e)[:300])
 json.dump({"id": vid, "url": f"https://youtu.be/{vid}"}, open("out/youtube.json", "w"))
 open("out/video_id.txt", "w").write(vid)
 print("video url https://youtu.be/" + vid)
