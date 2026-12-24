@@ -237,9 +237,12 @@ jobs:
       - name: Upload to YouTube (main only, no thumbnail step)
         if: env.MODE != 'test'
         env:
+          SCRIPT_KEY: ${{ secrets.SCRIPT_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           pip install --quiet google-api-python-client google-auth
-          python src/ci/youtube_upload.py final.mp4 out/seo.json out/captions.srt
+          THUMB=""
+          if [ -f src/remotion/short_${{ inputs.slot }}_thumb.jpg.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -md sha256 -in src/remotion/short_${{ inputs.slot }}_thumb.jpg.enc -out thumb.jpg -pass env:SCRIPT_KEY && THUMB=thumb.jpg; fi
+          python src/ci/youtube_upload.py final.mp4 out/seo.json out/captions.srt $THUMB
