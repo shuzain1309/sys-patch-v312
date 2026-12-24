@@ -182,14 +182,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
+        id: dl-render
+        continue-on-error: true
         with:
           name: shortrender-${{ inputs.slot }}
           path: render
       - uses: actions/download-artifact@v4
+        if: steps.dl-render.outcome == 'failure'
+        with:
+          name: shortrender-${{ inputs.slot }}
+          path: render
+      - uses: actions/download-artifact@v4
+        id: dl-audio
+        continue-on-error: true
         with:
           name: shortnarration-${{ inputs.slot }}
           path: audio
       - uses: actions/download-artifact@v4
+        if: steps.dl-audio.outcome == 'failure'
+        with:
+          name: shortnarration-${{ inputs.slot }}
+          path: audio
+      - uses: actions/download-artifact@v4
+        id: dl-out
+        continue-on-error: true
+        with:
+          name: shortout-${{ inputs.slot }}
+          path: out
+      - uses: actions/download-artifact@v4
+        if: steps.dl-out.outcome == 'failure'
         with:
           name: shortout-${{ inputs.slot }}
           path: out
