@@ -1,0 +1,55 @@
+[
+ {
+  "id": "ha_long_bay",
+  "q": "Ha Long Bay limestone islands Vietnam",
+  "must": [
+   "ha",
+   "long"
+  ],
+  "alt": "The drawn river_vn karst backdrop. LICENCE RISK: modern landscape photos often CC BY-SA; fetch must return PD/CC0/CC-BY or parent drops to drawn backdrop."
+ },
+ {
+  "id": "tran_hung_dao_statue",
+  "q": "Tran Hung Dao statue Vietnam",
+  "must": [
+   "tran",
+   "hung"
+  ],
+  "alt": "The drawn Tran Hung Dao actor with name card on river_vn. LICENCE RISK: statue photos often CC BY-SA; verify credit JSON, PD/CC0/CC-BY only."
+ },
+ {
+  "id": "hue_citadel",
+  "q": "Hue Imperial Citadel Vietnam gate",
+  "must": [
+   "hue"
+  ],
+  "alt": "The drawn citadel_vn backdrop. LICENCE RISK: many Commons files CC BY-SA; verify credit JSON, PD/CC0/CC-BY only."
+ },
+ {
+  "id": "dien_bien_phu",
+  "q": "Dien Bien Phu battlefield memorial Vietnam",
+  "must": [
+   "dien",
+   "bien"
+  ],
+  "alt": "The drawn mountain_vn backdrop with bicycle_vn. Historic 1954 photos may be PD; verify credit JSON."
+ },
+ {
+  "id": "saigon_1975_evacuation",
+  "q": "Saigon evacuation 1975 helicopter embassy photograph",
+  "must": [
+   "saigon",
+   "evacuation"
+  ],
+  "alt": "The drawn saigon_vn backdrop. US government photograph, expect public domain; verify credit JSON."
+ },
+ {
+  "id": "ho_chi_minh_portrait",
+  "q": "Ho Chi Minh portrait 1946",
+  "must": [
+   "ho",
+   "chi"
+  ],
+  "alt": "The drawn Ho Chi Minh actor with name card. Pre-1950 portrait, expect public domain; verify credit JSON."
+ }
+]
