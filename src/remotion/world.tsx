@@ -41,6 +41,7 @@ import {PhilistinesProp, isPhilistinesProp, PhilistinesBg, isPhilistinesBg, PHIL
 import {CanadaProp, isCanadaProp, CanadaBg, isCanadaBg, CANADA_GROUND} from './canada_pack';
 import {VietnamProp, isVietnamProp, VietnamBg, isVietnamBg, VIETNAM_GROUND} from './vietnam_pack';
 import {ChinaProp, isChinaProp, ChinaBg, isChinaBg, CHINA_GROUND} from './china_pack';
+import {EgyptProp, isEgyptProp, EgyptBg, isEgyptBg, EGYPT_GROUND} from './egypt_pack';
 
 export const HAND = typeof window === 'undefined' ? 'sans-serif' : loadHand('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
 export const INK = '#241c17';
@@ -973,6 +974,7 @@ const PropArt: React.FC<{p: PropT; f: number; seed: string}> = ({p, f, seed}) =>
   if (isCanadaProp(p.k)) return <CanadaProp p={p} f={f} seed={seed} />;
   if (isVietnamProp(p.k)) return <VietnamProp p={p} f={f} seed={seed} />;
   if (isChinaProp(p.k)) return <ChinaProp p={p} f={f} seed={seed} />;
+  if (isEgyptProp(p.k)) return <EgyptProp p={p} f={f} seed={seed} />;
   const c = p.c;
   switch (p.k) {
     case 'house': {
@@ -1685,6 +1687,7 @@ const Backdrop: React.FC<{bg: BgKind; tod: Tod; f: number; cx: number; seed: str
   if (isCanadaBg(bg)) return <CanadaBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (isVietnamBg(bg)) return <VietnamBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (isChinaBg(bg)) return <ChinaBg bg={bg as any} f={f} cx={cx} seed={seed} />;
+  if (isEgyptBg(bg)) return <EgyptBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (bg === 'parchment') {
     // 6.i.2 parchment wash: procedural, deterministic (seeded) — soft blotches, fibre flecks, a darker foot band and a vignette. Boards/photos mount on it; flat 'plain' stays available.
     return (
