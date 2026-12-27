@@ -1,0 +1,238 @@
+[
+ {
+  "alt": "Drawn labelled Turing actor. Licence: PD on Commons (Elliott & Fry, 29 Mar 1951) - low risk, should pass PD/CC0/CC-BY fetch filter. Verify credit JSON after fetch.",
+  "file": "Alan Turing (1951).jpg",
+  "id": "alan_turing_portrait",
+  "must": [
+   "turing"
+  ],
+  "q": "Alan Turing portrait 1951 Elliott Fry"
+ },
+ {
+  "alt": "Drawn labelled Lovelace actor. Licence: PD-Art (Alfred Edward Chalon, 1838) - low risk, should pass filter.",
+  "file": "Ada lovelace.jpg",
+  "id": "ada_lovelace_portrait",
+  "must": [
+   "lovelace"
+  ],
+  "q": "Ada Lovelace portrait Chalon"
+ },
+ {
+  "alt": "Drawn labelled Babbage actor + brass gears prop. Licence: PD (1860, author unknown / life+70) - low risk. Avoid NPG-sourced variants with third-party claim notices.",
+  "file": "Charles Babbage - 1860.jpg",
+  "id": "charles_babbage_portrait",
+  "must": [
+   "babbage"
+  ],
+  "q": "Charles Babbage portrait 1860"
+ },
+ {
+  "alt": "Drawn ENIAC room / cable props. Licence: PD, U.S. Army photo (Betty Jennings + Frances Bilas, Feb 1946, ARL) - low risk, ideal pin. Credit U.S. Army Photo.",
+  "file": "Two women operating ENIAC (full resolution).jpg",
+  "id": "eniac_us_army",
+  "must": [
+   "eniac"
+  ],
+  "q": "ENIAC two women operating US Army 1946"
+ },
+ {
+  "alt": "Map to Hanover + drawn campus. Licence: PD released by author Kane5187 - low risk. Most other Dartmouth/Baker Library photos are CC BY-SA and will MISS the fetch licence filter; do not substitute those.",
+  "file": "Dartmouth College campus 2007-06-23 Dartmouth Hall 02.JPG",
+  "id": "dartmouth_college",
+  "must": [
+   "dartmouth"
+  ],
+  "q": "Dartmouth College Dartmouth Hall Hanover"
+ },
+ {
+  "alt": "Drawn labelled Rosenblatt actor + neuron diagram. Licence: PD, U.S. Navy / National Museum of the U.S. Navy (Mark I Perceptron, Charles Wightman adjusting) - low risk if file resolves; if fetch misses, q+must should find the Navy original. No PD Rosenblatt face portrait verified - do not pin a Cornell portrait without licence check.",
+  "file": "330-PSA-80-60 (USN 710739) (20897323365).jpg",
+  "id": "mark_i_perceptron",
+  "must": [
+   "perceptron"
+  ],
+  "q": "Mark I Perceptron Rosenblatt US Navy"
+ },
+ {
+  "alt": "Drawn labelled Weizenbaum actor + ELIZA chat window recreation (preferred fallback). Licence risk HIGH/UNVERIFIED: no exact Commons file name verified in this pass; secondary credits claim a 1982 Rochester Institute of Technology photo is PD and an ELIZA terminal screenshot is PD, but neither file name was confirmed - file omitted deliberately, q+must drive fetch. If fetch returns CC BY-SA / non-commercial it will MISS filter; ship drawn chat window instead, never a screenshot of unknown rights.",
+  "id": "eliza_weizenbaum",
+  "must": [
+   "weizenbaum"
+  ],
+  "q": "Joseph Weizenbaum ELIZA chatbot terminal"
+ },
+ {
+  "alt": "Drawn chessboard / Deep Blue cabinets. Licence: CC BY 2.0 (James the photographer, Computer History Museum display, not 1997 match footage) - should pass CC-BY filter, attribution required in credit JSON. Caption must not imply match-day photo.",
+  "file": "Deep Blue.jpg",
+  "id": "deep_blue_computer",
+  "must": [
+   "deep",
+   "blue"
+  ],
+  "q": "IBM Deep Blue Computer History Museum"
+ },
+ {
+  "alt": "Drawn labelled Kasparov actor at chessboard (preferred fallback). Licence risk HIGH: verified Commons portraits are CC BY-SA 3.0 (e.g. 2007 Cologne photo) and will MISS PD/CC0/CC-BY fetch filter; 1997 match photos are press/Getty - never use. File omitted deliberately; only accept fetch result if licence is PD/CC0/CC-BY in credit JSON.",
+  "id": "garry_kasparov",
+  "must": [
+   "kasparov"
+  ],
+  "q": "Garry Kasparov chess portrait"
+ },
+ {
+  "alt": "Drawn labelled Hinton actor. Licence: CC BY 2.0 (Ramsey Cardy / Collision via Sportsfile, 28 June 2023) - should pass filter, attribution required. Avoid Nobel-lecture Hinton photos: CC BY-SA 4.0, will MISS filter.",
+  "file": "Geoffrey Hinton - Collision 2023 - Centre Stage RCZ 1307 (cropped).jpg",
+  "id": "geoffrey_hinton",
+  "must": [
+   "hinton"
+  ],
+  "q": "Geoffrey Hinton Collision 2023"
+ },
+ {
+  "alt": "Drawn labelled Fei-Fei Li actor + ImageNet grid. Licence: CC BY 2.0 (ITU Pictures, 8 June 2017) - should pass filter, attribution required.",
+  "file": "Fei-Fei Li at AI for Good 2017.jpg",
+  "id": "fei_fei_li",
+  "must": [
+   "fei-fei",
+   "li"
+  ],
+  "q": "Fei-Fei Li AI for Good 2017 ITU"
+ },
+ {
+  "alt": "Drawn labelled Lee Sedol actor + Go board / Move 37 diagram. Licence: CC BY 2.0 (LG Electronics, 26 May 2016, after the match - not match footage) - should pass filter, attribution required. AlphaGo match/board diagrams on Commons are CC BY-SA 4.0 and will MISS filter; DeepMind match photos are not free - never use.",
+  "file": "Lee Se-Dol.jpg",
+  "id": "lee_sedol_alphago",
+  "must": [
+   "lee",
+   "sedol"
+  ],
+  "q": "Lee Sedol Go 2016 LG Electronics"
+ },
+ {
+  "alt": "Drawn Hong Kong skyline / map. Licence: CC0 1.0 (Victoria Harbour skyscrapers) - low risk, should pass filter. Generic skyline only; no Arup building/person imagery.",
+  "file": "Victoria Harbour skyscrapers.jpg",
+  "id": "hong_kong_skyline",
+  "must": [
+   "hong",
+   "kong"
+  ],
+  "q": "Hong Kong Victoria Harbour skyscrapers skyline"
+ },
+ {
+  "alt": "Drawn departure-board prop with frozen/cancelled rows (preferred, avoids airline logos). Licence risk MEDIUM: no exact PD/CC0/CC-BY Commons file verified in this pass - file omitted, q+must drive fetch/Openverse. Reject CC BY-SA (will MISS filter), NC, and any board showing identifiable passengers. Label on screen NOT AI per script Ch.13.",
+  "id": "airport_departure_board",
+  "must": [
+   "airport",
+   "departure"
+  ],
+  "q": "airport departure board flights cancelled"
+ },
+ {
+  "alt": "Drawn trading-floor / order-book waterfall. Licence risk MEDIUM-HIGH: no exact PD/CC0/CC-BY file verified; most NYSE floor photos are press or CC BY-SA (will MISS filter). File omitted, q+must drive fetch/Openverse; prefer generic screens/charts with no exchange logos or identifiable traders. Label ALGORITHMIC, not generative AI, per script Ch.13A.",
+  "id": "trading_floor_stock_exchange",
+  "must": [
+   "trading",
+   "floor"
+  ],
+  "q": "stock exchange trading floor screens"
+ },
+ {
+  "alt": "Drawn video-call grid with dissolving faces (preferred for hook/thumbnail right side - no real person implied to be a scammer/victim). Licence risk MEDIUM: no exact PD/CC0/CC-BY file verified; stock-style phone photos are often CC BY-SA/NC or model-released stock. File omitted, q+must drive fetch/Openverse; reject any image with recognisable real faces presented as the Arup call.",
+  "id": "smartphone_video_call",
+  "must": [
+   "video",
+   "call"
+  ],
+  "q": "smartphone video call person holding phone"
+ },
+ {
+  "id": "headline_arup_deepfake",
+  "q": "https://www.engadget.com/scammers-use-deepfakes-to-steal-256-million-from-a-multinational-firm-034033977.html",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'Scammers use deepfakes to steal $25.6 million from a multinational firm', date 5 Feb 2024; crop headline region only, no article photos/body Engadget, 5 Feb 2024. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/01-arup-deepfake-engadget-2024-02-05.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_arup_deepfake.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_crowdstrike_outage",
+  "q": "https://www.aljazeera.com/economy/2024/7/19/australia-struck-by-major-it-outage-hitting-banks-media-telecoms",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'CrowdStrike IT outage causes chaos, disrupting airlines, banks, media', date 19 Jul 2024; crop headline region only, no article photos/body Al Jazeera, 19 Jul 2024. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/02-crowdstrike-outage-aljazeera-2024-07-19.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_crowdstrike_outage.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_knight_capital",
+  "q": "https://engineering.purdue.edu/ee695b/public-web/handouts/References/DependabilityInTheNews/knight_capital_trading_glitch_nytimes_2012.pdf",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'Knight Capital Says Trading Glitch Cost It $440 Million', date 2 Aug 2012; crop headline region only, no article photos/body The New York Times (DealBook), 2 Aug 2012. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/03-knight-capital-nytimes-2012-08-02.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_knight_capital.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_flash_crash",
+  "q": "https://www.royalgazette.com/other/business/article/20110211/dow-plunges-on-greek-debt-fears/",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'Dow plunges on Greek debt fears', date 7 May 2010; crop headline region only, no article photos/body AP via The Royal Gazette, 7 May 2010. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/08-flash-crash-ap-royalgazette-2010-05-07.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_flash_crash.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_notam_outage",
+  "q": "https://japannews.yomiuri.co.jp/news-services/ap/20230111-83212/",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'All departing US flights grounded after FAA computer outage', date 11 Jan 2023; crop headline region only, no article photos/body The Japan News (Associated Press), 11 Jan 2023. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/04-notam-outage-japannews-ap-2023-01-12.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_notam_outage.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_fbi_losses",
+  "q": "https://www.bleepingcomputer.com/news/security/fbi-us-lost-record-166-billion-to-cybercrime-in-2024/",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'FBI: US lost record $16.6 billion to cybercrime in 2024', date 23 Apr 2025; crop headline region only, no article photos/body BleepingComputer, 23 Apr 2025. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/05-fbi-cybercrime-bleepingcomputer-2025-04-23.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_fbi_losses.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_goldman_jobs",
+  "q": "https://www.ndtv.com/world-news/goldman-sachs-predicts-ai-could-replace-300-million-jobs-3902484/amp/1",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'Goldman Sachs Predicts AI Could Replace 300 Million Jobs', date 29 Mar 2023; crop headline region only, no article photos/body NDTV, 29 Mar 2023. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/06-goldman-jobs-ndtv-2023-03-30.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_goldman_jobs.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_chatgpt_users",
+  "q": "https://www.engadget.com/chatgpt-100-million-users-january-130619073.html",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'ChatGPT reportedly reached 100 million users in January', date 2 Feb 2023; crop headline region only, no article photos/body Engadget, 2 Feb 2023. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/09-chatgpt-100m-engadget-2023-02-02.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_chatgpt_users.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ },
+ {
+  "id": "headline_hinton_nobel",
+  "q": "https://www.aljazeera.com/amp/news/2024/10/8/john-hopfield-and-geoffrey-hinton-win-nobel-prize-in-physics-2024",
+  "must": [
+   "headline",
+   "screenshot",
+   "exact"
+  ],
+  "alt": "EXACT screenshot of article page showing masthead, headline 'AI scientists John Hopfield, Geoffrey Hinton win 2024 physics Nobel Prize', date 8 Oct 2024; crop headline region only, no article photos/body Al Jazeera, 8 Oct 2024. Editorial fair-use candidate: headline/masthead/date only, brief commentary use, attribution in frame. Capture via browser route; verify headline/outlet/date visible before use. LOCAL FILE headlines/07-hinton-nobel-aljazeera-2024-10-08.jpg \u2014 exact screenshot already captured; direct-push to photo-cache/headline_hinton_nobel.jpg AFTER fetch-photos, never let fetch-photos substitute another image for this pin."
+ }
+]
