@@ -6,7 +6,8 @@
    "sutton",
    "hoo"
   ],
-  "alt": "Drawn crowns_en prop. Licence check PD/CC0/CC-BY only."
+  "alt": "Drawn crowns_en prop. Licence check PD/CC0/CC-BY only.",
+  "file": "File:Sutton Hoo helmet 2016.png"
  },
  {
   "id": "lindisfarne_priory",
@@ -14,7 +15,8 @@
   "must": [
    "lindisfarne"
   ],
-  "alt": "Drawn longship_en prop. Licence check required."
+  "alt": "Drawn longship_en prop. Licence check required.",
+  "file": "File:Holy Island Lindisfarne Castle.jpg"
  },
  {
   "id": "alfred_statue_winchester",
@@ -23,7 +25,8 @@
    "alfred",
    "winchester"
   ],
-  "alt": "Drawn Alfred actor. Licence check required."
+  "alt": "Drawn Alfred actor. Licence check required.",
+  "file": "File:King Alfred the Great Statue, Winchester, Hants.jpg"
  },
  {
   "id": "bayeux_tapestry",
@@ -40,6 +43,7 @@
    "westminster",
    "abbey"
   ],
-  "alt": "Drawn hall_en prop. Licence check required."
+  "alt": "Drawn hall_en prop. Licence check required.",
+  "file": "File:Westminster Abbey front, 2017.jpg"
  }
 ]
