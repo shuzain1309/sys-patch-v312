@@ -29,14 +29,16 @@
  },
  {
   "id": "intramuros_manila",
+  "file": "File:Philippines, Manila, 1899- U.S. soldiers and insurrecto prisoners at the cathedral, Walled City LCCN2005691616.jpg",
   "q": "Intramuros Manila walled city",
   "must": [
-   "intramuros"
+   "manila"
   ],
   "alt": "Drawn fort_ph prop. Licence check required."
  },
  {
   "id": "aguinaldo_portrait",
+  "file": "File:Emilio Aguinaldo ca. 1919 (Restored).jpg",
   "q": "Emilio Aguinaldo portrait",
   "must": [
    "aguinaldo"
