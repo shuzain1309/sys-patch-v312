@@ -1,0 +1,54 @@
+[
+ {
+  "id": "rizal_portrait",
+  "file": "File:Portrait of Jos\u00e9 Rizal (1883).jpg",
+  "q": "Jose Rizal portrait",
+  "must": [
+   "rizal"
+  ],
+  "alt": "Drawn book_ph prop. Licence check PD/CC0/CC-BY only."
+ },
+ {
+  "id": "bonifacio_portrait",
+  "file": "File:Andr\u00e9s Bonifacio photo.jpg",
+  "q": "Andres Bonifacio portrait",
+  "must": [
+   "bonifacio"
+  ],
+  "alt": "Drawn bolo_ph prop. Licence check required."
+ },
+ {
+  "id": "manila_bay_1898",
+  "file": "File:Battle of Manila Bay by James Gale Tyler (1898).jpg",
+  "q": "Battle of Manila Bay 1898",
+  "must": [
+   "manila",
+   "bay"
+  ],
+  "alt": "Drawn flags_ph prop. Licence check required."
+ },
+ {
+  "id": "intramuros_manila",
+  "q": "Intramuros Manila walled city",
+  "must": [
+   "intramuros"
+  ],
+  "alt": "Drawn fort_ph prop. Licence check required."
+ },
+ {
+  "id": "aguinaldo_portrait",
+  "q": "Emilio Aguinaldo portrait",
+  "must": [
+   "aguinaldo"
+  ],
+  "alt": "Drawn flags_ph prop. Licence check required."
+ },
+ {
+  "id": "macarthur_leyte",
+  "q": "MacArthur Leyte 1944 wading ashore",
+  "must": [
+   "macarthur"
+  ],
+  "alt": "Drawn flags_ph prop. Licence check required."
+ }
+]
