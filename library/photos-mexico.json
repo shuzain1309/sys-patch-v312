@@ -1,0 +1,58 @@
+[
+ {
+  "id": "santa_anna_portrait",
+  "file": "File:President Antonio López de Santa Anna.jpg",
+  "q": "Antonio Lopez de Santa Anna portrait",
+  "must": [
+   "santa",
+   "anna"
+  ],
+  "alt": "Drawn flag_mx prop. Licence check PD/CC0/CC-BY only."
+ },
+ {
+  "id": "polk_portrait",
+  "file": "File:JamesKnoxPolk.jpg",
+  "q": "James K Polk portrait",
+  "must": [
+   "polk"
+  ],
+  "small_ok": true,
+  "alt": "Drawn treaty_mx prop. Licence check required."
+ },
+ {
+  "id": "taylor_portrait",
+  "file": "File:Major General Zachary Taylor LCCN2004669620.jpg",
+  "q": "Zachary Taylor portrait general",
+  "must": [
+   "taylor"
+  ],
+  "alt": "Drawn cannon_mx prop. Licence check required."
+ },
+ {
+  "id": "scott_portrait",
+  "file": "File:Winfield Scott.png",
+  "q": "Winfield Scott portrait general",
+  "must": [
+   "scott"
+  ],
+  "alt": "Drawn cannon_mx prop. Licence check required."
+ },
+ {
+  "id": "chapultepec_battle",
+  "file": "File:Battle of Chapultepec. September 1847. Copy of print by J. Duthie after H. Billings., ca. 1900 - 1982 - NARA - 531096.tif",
+  "q": "Battle of Chapultepec 1847 painting",
+  "must": [
+   "chapultepec"
+  ],
+  "alt": "Drawn fort_mx prop. Licence check required."
+ },
+ {
+  "id": "alamo_battle",
+  "file": "File:Battle of the Alamo - Percy Moran. LCCN92515472.jpg",
+  "q": "Battle of the Alamo painting",
+  "must": [
+   "alamo"
+  ],
+  "alt": "Drawn alamo_mx prop. Licence check required."
+ }
+]
