@@ -1,0 +1,59 @@
+[
+ {
+  "id": "khmelnytsky_portrait",
+  "file": "File:Bohdan Khmelnytsky.jpg",
+  "q": "Bohdan Khmelnytsky",
+  "must": [
+   "khmelnytsky"
+  ],
+  "alt": "Drawn flag_ua prop. Licence check PD/CC0/CC-BY only."
+ },
+ {
+  "id": "mazepa_portrait",
+  "file": "File:Defection of Ivan Mazepa, 1708.jpg",
+  "q": "Ivan Mazepa defection 1708",
+  "must": [
+   "mazepa"
+  ],
+  "alt": "Drawn flag_ua prop. Licence check required."
+ },
+ {
+  "id": "shevchenko_portrait",
+  "file": "File:Taras Shevchenko selfportrait oil 1840.jpg",
+  "q": "Taras Shevchenko self portrait 1840",
+  "must": [
+   "shevchenko"
+  ],
+  "alt": "Drawn wheat_ua prop. Licence check required."
+ },
+ {
+  "id": "sophia_kyiv",
+  "file": "File:St Sophia bell tower Kiev dome 2018 G1.jpg",
+  "q": "Saint Sophia Cathedral Kyiv bell tower",
+  "must": [
+   "sophia"
+  ],
+  "alt": "Drawn cathedral_ua prop. Licence check required."
+ },
+ {
+  "id": "golden_gate_kyiv",
+  "file": "File:Golden Gate Kiev 2018 G1.jpg",
+  "q": "Golden Gate Kyiv",
+  "must": [
+   "golden",
+   "gate"
+  ],
+  "alt": "Drawn fort_ua prop. Licence check required."
+ },
+ {
+  "id": "hrushevsky_portrait",
+  "file": "File:Портрет Михайла Грушевського (Труш).jpg",
+  "q": "Mykhailo Hrushevsky portrait Trush",
+  "must": [
+   "hrushevsky",
+   "грушевського"
+  ],
+  "small_ok": true,
+  "alt": "Drawn treaty_ua prop. Licence check required."
+ }
+]
