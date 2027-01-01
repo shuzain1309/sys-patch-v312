@@ -1,0 +1,8 @@
+[
+ {"id":"byblos_ruins","file":"File:Byblos ancient ruins, Byblos, Lebanon.jpg","q":"Byblos ancient ruins Lebanon","must":["byblos"],"alt":"Drawn temple_ph prop. Licence check PD/CC0/CC-BY only."},
+ {"id":"cedars_lebanon","file":"File:Lebanon cedar forest.jpg","q":"cedars of Lebanon forest","must":["cedar"],"alt":"Drawn cedar_ph prop. Licence check required."},
+ {"id":"murex_shell","file":"File:Bolinus brandaris (purple dye murex snail) (24757422736).jpg","q":"murex shell purple dye","must":["murex","bolinus"],"alt":"Drawn dye_ph prop. Licence check required."},
+ {"id":"eshmunazar_sarcophagus","file":"File:Sarcophagus of Eshmunazar II.jpg","q":"Eshmunazar sarcophagus","must":["eshmunazar"],"alt":"Drawn stele_ph prop. Licence check required."},
+ {"id":"dido_carthage","file":"File:Turner Dido Building Carthage.jpg","q":"Dido building Carthage Turner","must":["dido"],"alt":"Drawn coin_ph prop. Licence check required."},
+ {"id":"byblos_pines","file":"File:Byblos pine trees and ancient ruins, Byblos, Lebanon.jpg","q":"Byblos pine trees ancient ruins","must":["byblos"],"alt":"Drawn fort_ph prop. Licence check required."}
+]

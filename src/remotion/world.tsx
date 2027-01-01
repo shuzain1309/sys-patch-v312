@@ -47,6 +47,7 @@ import {EnglandProp, isEnglandProp, EnglandBg, isEnglandBg, ENGLAND_GROUND} from
 import {PhilippinesProp, isPhilippinesProp, PhilippinesBg, isPhilippinesBg, PHILIPPINES_GROUND} from './philippines_pack';
 import {MexicoProp, isMexicoProp, MexicoBg, isMexicoBg, MEXICO_GROUND} from './mexico_pack';
 import {UkraineProp, isUkraineProp, UkraineBg, isUkraineBg, UKRAINE_GROUND} from './ukraine_pack';
+import {PhoeniciaProp, isPhoeniciaProp, PhoeniciaBg, isPhoeniciaBg, PHOENICIA_GROUND} from './phoenicia_pack';
 
 export const HAND = typeof window === 'undefined' ? 'sans-serif' : loadHand('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
 export const INK = '#241c17';
@@ -985,6 +986,7 @@ const PropArt: React.FC<{p: PropT; f: number; seed: string}> = ({p, f, seed}) =>
   if (isPhilippinesProp(p.k)) return <PhilippinesProp p={p} f={f} seed={seed} />;
   if (isMexicoProp(p.k)) return <MexicoProp p={p} f={f} seed={seed} />;
   if (isUkraineProp(p.k)) return <UkraineProp p={p} f={f} seed={seed} />;
+  if (isPhoeniciaProp(p.k)) return <PhoeniciaProp p={p} f={f} seed={seed} />;
   const c = p.c;
   switch (p.k) {
     case 'house': {
@@ -1703,6 +1705,7 @@ const Backdrop: React.FC<{bg: BgKind; tod: Tod; f: number; cx: number; seed: str
   if (isPhilippinesBg(bg)) return <PhilippinesBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (isMexicoBg(bg)) return <MexicoBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (isUkraineBg(bg)) return <UkraineBg bg={bg as any} f={f} cx={cx} seed={seed} />;
+  if (isPhoeniciaBg(bg)) return <PhoeniciaBg bg={bg as any} f={f} cx={cx} seed={seed} />;
   if (bg === 'parchment') {
     // 6.i.2 parchment wash: procedural, deterministic (seeded) — soft blotches, fibre flecks, a darker foot band and a vignette. Boards/photos mount on it; flat 'plain' stays available.
     return (
