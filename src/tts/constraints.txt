@@ -6,3 +6,5 @@ thinc<8.3.7
 cymem<2.0.12
 preshed<3.0.10
 murmurhash<1.0.14
+# av 19 removed metadata_errors kwarg used by faster-whisper 1.2.1 decode_audio (2027-01-01)
+av<19
