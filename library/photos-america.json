@@ -1,0 +1,56 @@
+[
+ {
+  "id": "chaco_canyon",
+  "file": "File:Chaco Canyon Chetro Ketl great kiva plaza NPS.jpg",
+  "q": "Chaco Canyon Chetro Ketl",
+  "must": [
+   "chaco"
+  ],
+  "alt": "Drawn cliff_am prop."
+ },
+ {
+  "id": "maya_codex",
+  "file": "File:Dresden codex, page 2.jpg",
+  "q": "Dresden codex page",
+  "must": [
+   "dresden"
+  ],
+  "alt": "Drawn codex_am prop."
+ },
+ {
+  "id": "tenochtitlan_model",
+  "file": "File:Model of Tenochtitlan Ceremonial Center (9755493573).jpg",
+  "q": "Model of Tenochtitlan Ceremonial Center",
+  "must": [
+   "tenochtitlan"
+  ],
+  "alt": "Drawn tenochtitlan_am prop."
+ },
+ {
+  "id": "machu_picchu",
+  "file": "File:Peru Machu Picchu Sunrise.jpg",
+  "q": "Machu Picchu sunrise",
+  "must": [
+   "machu"
+  ],
+  "alt": "Drawn inca_am prop."
+ },
+ {
+  "id": "mesa_verde",
+  "file": "File:Mesa-Verde---Cliff-Palace-in 1891 - edit1.jpg",
+  "q": "Mesa Verde Cliff Palace 1891",
+  "must": [
+   "mesa"
+  ],
+  "alt": "Drawn cliff_am prop."
+ },
+ {
+  "id": "caral",
+  "file": "File:Caral-Supe in Peru.jpg",
+  "q": "Caral Supe Peru",
+  "must": [
+   "caral"
+  ],
+  "alt": "Drawn calendar_am prop."
+ }
+]
